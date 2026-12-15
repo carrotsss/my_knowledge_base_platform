@@ -1,0 +1,2341 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "杭州零信任 VPN-用户使用手册"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                144.48,
+                104.45870000000002,
+                450.5885,
+                126.40870000000007
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第一章 准备工作"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                90.0,
+                163.82819999999992,
+                210.3481,
+                179.77819999999997
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.1.确认需要登陆的 VPN"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                90.0,
+                214.9847000000001,
+                268.07529999999997,
+                233.32720000000006
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "杭州测试环境零信任 VPN 信息如下："
+                    }
+                ]
+            },
+            "bbox": [
+                90.0,
+                259.4075,
+                344.62790000000007,
+                275.35749999999996
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "[公司外]访问地址：https://202.96.123.18:9091"
+                    }
+                ]
+            },
+            "bbox": [
+                90.0,
+                290.6065000000001,
+                410.1294000000002,
+                306.5565
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "[公司内]访问地址：https://10.10.20.6"
+                    }
+                ]
+            },
+            "bbox": [
+                90.0,
+                321.8075,
+                350.4910500000002,
+                337.7575
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "客户端：aTrust（需使用客户端连接，下载地址如下）"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                90.0,
+                353.0065,
+                470.75,
+                368.9565
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "https://202.96.123.18:9091/portal/#!/down_client_new"
+                    }
+                ]
+            },
+            "bbox": [
+                90.0,
+                384.2065,
+                459.69335000000007,
+                400.1565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "安卓："
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                90.0,
+                572.1275,
+                137.9891,
+                588.0775000000001
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "IOS："
+                    }
+                ]
+            },
+            "bbox": [
+                273.6,
+                572.1275,
+                311.509,
+                589.1854
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1.2.准备手机令牌（使用腾讯身份验证器 APP）"
+                    }
+                ]
+            },
+            "bbox": [
+                90.0,
+                615.3046999999999,
+                428.509,
+                633.7662
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "注意：苹果手机请在 App Store 中下载安装。"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                90.0,
+                659.8465,
+                408.94820000000004,
+                675.7964999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "序"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                96.72,
+                691.5275,
+                112.67,
+                707.4775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "操作步骤"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                149.159,
+                691.5275,
+                213.10749999999996,
+                707.4775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "截图演示"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                342.12,
+                691.5275,
+                406.06850000000003,
+                707.4775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "号"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                96.72,
+                722.7275000000001,
+                112.67,
+                738.6775
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1"
+                    }
+                ]
+            },
+            "bbox": [
+                100.44,
+                209.12750000000005,
+                108.096,
+                225.0775
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2"
+                    }
+                ]
+            },
+            "bbox": [
+                100.8,
+                521.6065,
+                108.6474,
+                537.5564999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "打开【微信】"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                84.32749999999999,
+                233.14999999999998,
+                100.27749999999992
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "【扫一扫】，"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                130.2,
+                115.52750000000003,
+                239.509,
+                131.47749999999996
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "扫 描 右 侧 二"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                146.72749999999996,
+                230.74849999999998,
+                162.6774999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "维 码 ， 进 入"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                177.9275,
+                230.74849999999998,
+                193.87749999999994
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "【 腾 讯 身 份"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                209.12750000000005,
+                230.74849999999998,
+                225.0775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "验证器】下载"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                240.3275,
+                230.75,
+                256.2774999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "页面，或点击"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                271.52750000000003,
+                230.75,
+                287.47749999999996
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "二 维 码 下 方"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                302.72749999999996,
+                230.74849999999998,
+                318.6774999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "链接下载；"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                333.9275,
+                215.75,
+                349.8775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "取消【应用宝"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                365.60650000000004,
+                232.18759999999997,
+                381.5565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "官方下载】的"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                396.8075,
+                232.18759999999997,
+                412.7575
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "勾选（若不取"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                428.0065,
+                232.1888,
+                443.9565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "消，直接点击"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                459.2065,
+                232.0673,
+                475.1565
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【安全下载】，"
+                    }
+                ]
+            },
+            "bbox": [
+                130.2,
+                490.40650000000005,
+                240.10899999999998,
+                506.35650000000004
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "会先下载安装"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                521.6065,
+                232.0673,
+                537.5564999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "【 腾 讯 应 用"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                552.8065,
+                232.1891,
+                568.7565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "宝】APP），然"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                584.0065000000001,
+                232.19,
+                599.9565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "后点击【普通"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                615.2065,
+                232.18759999999997,
+                631.1565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "下载】，下载"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                646.4075,
+                232.19,
+                662.3575000000001
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "APP，并安装"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.2,
+                677.6065,
+                217.54849999999996,
+                693.5564999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "https://sj.qq.com/appdetail/com.tence"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                243.0,
+                238.64650000000006,
+                503.08330000000007,
+                254.5965
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "nt.authenticator?&from_wxz=1"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                243.0,
+                269.8465000000001,
+                458.8462500000001,
+                285.79650000000004
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "3 完成安装"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                100.68,
+                174.6875,
+                194.14849999999996,
+                190.63749999999993
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第二章 SSL VPN 绑定动态令牌"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                90.0,
+                350.6682,
+                300.3482,
+                369.69655
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "序"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                96.959,
+                402.5675,
+                112.909,
+                418.5175
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "操作步骤"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                149.759,
+                402.5675,
+                213.70749999999995,
+                418.5175
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "号"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                96.959,
+                433.76750000000004,
+                112.909,
+                449.71750000000003
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "电脑浏览器"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                468.6875,
+                216.35000000000002,
+                484.6375
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "打开"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                499.88750000000005,
+                164.14999999999998,
+                515.8375000000001
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "https://202.9"
+                    }
+                ]
+            },
+            "bbox": [
+                130.8,
+                531.0875,
+                225.8689,
+                547.0374999999999
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "6.123.18:9091"
+                    }
+                ]
+            },
+            "bbox": [
+                130.8,
+                562.2875,
+                231.21165000000005,
+                578.2375
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1"
+                    }
+                ]
+            },
+            "bbox": [
+                100.8,
+                593.4875000000001,
+                108.456,
+                609.4375
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": ",在页面右上"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                593.4875000000001,
+                220.67000000000002,
+                609.4375
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "角，点击【下"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                624.6875,
+                231.35,
+                640.6375
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "载】，下载"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                655.8875,
+                216.35,
+                671.8375000000001
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "aTrust 客户"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                687.0875,
+                217.54999999999998,
+                703.0374999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "端，并安装；"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                718.2875,
+                233.75,
+                734.2375
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "截图演示"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                342.48,
+                402.5675,
+                406.42850000000004,
+                418.5175
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2"
+                    }
+                ]
+            },
+            "bbox": [
+                100.68,
+                224.72749999999996,
+                108.5274,
+                240.6774999999999
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "3"
+                    }
+                ]
+            },
+            "bbox": [
+                100.559,
+                509.24649999999997,
+                108.58185,
+                525.1965
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "待安装完成"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                84.32749999999999,
+                216.35000000000002,
+                100.27749999999992
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "后，打开"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                115.52750000000003,
+                198.95,
+                131.47749999999996
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "aTrus 客户"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                146.72749999999996,
+                209.509,
+                162.6774999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "端，输入杭州"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                177.9275,
+                231.35,
+                193.87749999999994
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "VPN 地址"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                209.12750000000005,
+                193.309,
+                225.0775
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "https://202.96."
+                    }
+                ]
+            },
+            "bbox": [
+                130.8,
+                240.3275,
+                230.07609999999997,
+                256.2774999999999
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "123.18:9091，"
+                    }
+                ]
+            },
+            "bbox": [
+                130.8,
+                271.52750000000003,
+                226.54999999999998,
+                287.47749999999996
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "点击【确定接"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                302.72749999999996,
+                231.35,
+                318.6774999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "入】，进入登"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                333.9275,
+                231.35,
+                349.8775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "陆页面；"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                365.1275,
+                198.95000000000002,
+                381.0775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "输 入 用 户 名"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                400.04650000000004,
+                231.3485,
+                415.9965
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "和密码，点击"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                431.2465,
+                231.35,
+                447.1965
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "登 陆 ， 点 击"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                462.4465,
+                231.3485,
+                478.3965
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "【登陆】，弹"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                493.6465,
+                231.35,
+                509.5965
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "出 动 态 口 令"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                524.8465,
+                231.3485,
+                540.7964999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "认证提示框，"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                556.0465,
+                233.75,
+                571.9965
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "直接点击【开"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                587.2465,
+                231.35,
+                603.1965
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "始绑定】；"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                618.4465,
+                216.35,
+                634.3965000000001
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "4"
+                    }
+                ]
+            },
+            "bbox": [
+                100.32,
+                177.9275,
+                108.91704999999999,
+                193.87749999999994
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "5"
+                    }
+                ]
+            },
+            "bbox": [
+                100.8,
+                468.5675,
+                108.5198,
+                484.5175
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "弹 出 一 个 二"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                84.32749999999999,
+                231.3485,
+                100.27749999999992
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "维码，此时需"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                115.52750000000003,
+                231.35,
+                131.47749999999996
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "要 在 手 机 上"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                146.72749999999996,
+                231.3485,
+                162.6774999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "的【腾讯身份"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                177.9275,
+                231.35,
+                193.87749999999994
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "验 证 器 】 APP"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                209.12750000000005,
+                232.056,
+                225.0775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "进 行 扫 码 绑"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                240.3275,
+                231.3485,
+                256.2774999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "定操作；"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                271.52750000000003,
+                198.95000000000002,
+                287.47749999999996
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "打开【腾讯身"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                421.76750000000004,
+                231.35,
+                437.71750000000003
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "份 验 证 器 】"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                452.96750000000003,
+                231.3485,
+                468.9175
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "APP，点击【二"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                484.1675,
+                231.35,
+                500.1175
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "维码激活】；"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                515.3675000000001,
+                233.75,
+                531.3175000000001
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "6"
+                    }
+                ]
+            },
+            "bbox": [
+                100.8,
+                223.04650000000004,
+                108.456,
+                238.99649999999997
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "7"
+                    }
+                ]
+            },
+            "bbox": [
+                100.559,
+                480.9275,
+                108.64565,
+                496.8775
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "8"
+                    }
+                ]
+            },
+            "bbox": [
+                100.44,
+                668.6065,
+                108.71805,
+                684.5564999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "将 摄 像 头 对"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                191.8465,
+                231.3485,
+                207.79649999999992
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "准 二 维 码 进"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                223.04650000000004,
+                231.3485,
+                238.99649999999997
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "行扫码绑定；"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                254.24649999999997,
+                233.75,
+                270.1964999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "手 机 上 提 示"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                402.9275,
+                231.3485,
+                418.8775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "操作成功后，"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                434.1275,
+                233.75,
+                450.0775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "接 着 在 电 脑"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                465.32750000000004,
+                231.3485,
+                481.27750000000003
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "上点击【我已"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                496.52750000000003,
+                231.35,
+                512.4775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "绑定，去输入"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                527.7275000000001,
+                231.35,
+                543.6775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "动态口令】；"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                558.9275,
+                233.75,
+                574.8775
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "将【腾讯身份"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                606.2065,
+                231.35,
+                622.1565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "验证器】中显"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                637.4075,
+                231.35,
+                653.3575000000001
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "示的 6 位数字"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                668.6065,
+                231.35,
+                684.5564999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "动 态 口 令 输"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                699.8065,
+                231.3485,
+                715.7565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "入 到 验 证 框"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                731.0065000000001,
+                231.3485,
+                746.9565
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "9"
+                    }
+                ]
+            },
+            "bbox": [
+                100.8,
+                262.52750000000003,
+                108.3922,
+                278.47749999999996
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "10"
+                    }
+                ]
+            },
+            "bbox": [
+                96.6,
+                450.2065,
+                112.47919999999999,
+                466.1565
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "11"
+                    }
+                ]
+            },
+            "bbox": [
+                96.6,
+                647.3675000000001,
+                112.4154,
+                663.3175000000001
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "中，点击【确"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                81.08749999999998,
+                231.35,
+                97.03749999999991
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "定】，即绑定"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                112.28750000000002,
+                231.35,
+                128.23749999999995
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "完成。"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                143.48749999999995,
+                181.55,
+                159.4374999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "新 用 户 首 次"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                231.3275,
+                231.3485,
+                247.27749999999992
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "登 陆 需 要 修"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                262.52750000000003,
+                231.3485,
+                278.47749999999996
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "改密码"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                293.72749999999996,
+                181.55,
+                309.6774999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "修改完成后，"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                419.0065,
+                233.75,
+                434.9565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "即 可 正 常 登"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                450.2065,
+                231.3485,
+                466.1565
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "录"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                481.40650000000005,
+                146.75,
+                497.35650000000004
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "在 绑 定 完 成"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                553.7675,
+                231.3485,
+                569.7175
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "后，每一次登"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                584.9675,
+                231.35,
+                600.9175
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "录杭州 VPN 帐"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                616.1675,
+                231.35,
+                632.1175000000001
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "号，都需要输"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                647.3675000000001,
+                231.35,
+                663.3175000000001
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "入 一 次 动 态"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                678.5675,
+                231.3485,
+                694.5174999999999
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "口令，才能验"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                709.7675,
+                231.35,
+                725.7175
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "证通过"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                130.8,
+                740.9675,
+                181.55,
+                756.9174999999999
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第三章 注意事项"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                90.0,
+                82.81299999999999,
+                210.3481,
+                98.76299999999992
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": " 动态令牌是基于时间戳算法的一次性密码，因此，请确保安装身"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                116.759,
+                134.32949999999994,
+                503.7582499999999,
+                150.27949999999998
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "份验证器的手机时间与标准北京时间一致。"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                90.0,
+                162.76999999999998,
+                344.03684999999996,
+                174.76999999999998
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": " 若因手机遗失、损坏，或误删令牌软件等，造成动态令牌不可用，"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                116.759,
+                188.92949999999996,
+                510.6,
+                204.8795
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "请先联系管理员解除绑定，然后重新进行绑定。"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                90.0,
+                217.3699999999999,
+                370.9165499999999,
+                229.3699999999999
+            ]
+        }
+    ]
+]

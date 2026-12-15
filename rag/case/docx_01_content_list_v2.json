@@ -1,0 +1,2920 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "MinerU supports DOCX document parsing now"
+                    }
+                ],
+                "level": 1
+            }
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/221660d8c87fb4719d1a4e68f83b4c8ada9d0c014641ded74b35a449b505fce7.png"
+                },
+                "image_caption": []
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "MinerU支持docx解析了"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "MinerU Team"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2026 年03月04日"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "这是带公式和超链接的页眉"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a^{2}+b^{2}=c^{2}"
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "MinerU官网",
+                        "url": "https://mineru.net/"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "这是带公式的页眉"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "e=mc^{2}"
+                    }
+                ]
+            }
+        }
+    ],
+    [
+        {
+            "type": "index",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "目 录",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "有序列表构成的章节标题",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ],
+                        "anchor": "_Toc223630197"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.1.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "显式空白字符表示",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ],
+                        "anchor": "_Toc223630198"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.2.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "带格式正文",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ],
+                        "anchor": "_Toc223630199"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.3.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "多级列表",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ],
+                        "anchor": "_Toc223630200"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.4.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "无序列表",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ],
+                        "anchor": "_Toc223630201"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "标题内包含公式 ",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "x=-b\\pm b2-4ac2a"
+                            },
+                            {
+                                "type": "text",
+                                "content": "\tiv"
+                            }
+                        ],
+                        "anchor": "_Toc223630202"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.1.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "标题内包含超链接hyperlink",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ],
+                        "anchor": "_Toc223630203"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.2.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "标题内包含 ",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "删除线",
+                                "style": [
+                                    "bold",
+                                    "strikethrough"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "斜体",
+                                "style": [
+                                    "bold",
+                                    "italic"
+                                ]
+                            }
+                        ],
+                        "anchor": "_Toc223630204"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.3.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "标题内包含公式",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "a2+b2=c2"
+                            },
+                            {
+                                "type": "text",
+                                "content": "和超链接hyperlink",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "\tiv"
+                            }
+                        ],
+                        "anchor": "_Toc223630205"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.4.",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "标题内包含公式",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "x+an=k=0nnkxkan-k"
+                            },
+                            {
+                                "type": "text",
+                                "content": "\tiv"
+                            }
+                        ],
+                        "anchor": "_Toc223630206"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "后面是正常的章节标题"
+                            }
+                        ],
+                        "anchor": "_Toc223630207"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1 这是第一章标题"
+                            }
+                        ],
+                        "anchor": "_Toc223630208"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.1\tSome images"
+                            }
+                        ],
+                        "anchor": "_Toc223630209"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.1.1\tGrouped images"
+                            }
+                        ],
+                        "anchor": "_Toc223630210"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.1.2\tUngrouped images"
+                            }
+                        ],
+                        "anchor": "_Toc223630211"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.2\tMany Tables"
+                            }
+                        ],
+                        "anchor": "_Toc223630212"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.2.1\tTable with rich cells"
+                            }
+                        ],
+                        "anchor": "_Toc223630213"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.2.2\tTable with nested table"
+                            }
+                        ],
+                        "anchor": "_Toc223630214"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.2.3\tTable with picture"
+                            }
+                        ],
+                        "anchor": "_Toc223630215"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.2.4\tTable with equations"
+                            }
+                        ],
+                        "anchor": "_Toc223630216"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.2.5\tTables"
+                            }
+                        ],
+                        "anchor": "_Toc223630217"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2 这是第二章标题"
+                            }
+                        ],
+                        "anchor": "_Toc223630218"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.1\t混合公式"
+                            }
+                        ],
+                        "anchor": "_Toc223630219"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.1.1\t箭头"
+                            }
+                        ],
+                        "anchor": "_Toc223630220"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.1.2\t希腊字母"
+                            }
+                        ],
+                        "anchor": "_Toc223630221"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.1.3\t链接符号"
+                            }
+                        ],
+                        "anchor": "_Toc223630222"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.1.4\t手写字母"
+                            }
+                        ],
+                        "anchor": "_Toc223630223"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.1.5\t德国哥特体字母"
+                            }
+                        ],
+                        "anchor": "_Toc223630224"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.1.6\t双线体字母"
+                            }
+                        ],
+                        "anchor": "_Toc223630225"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.1.7\t公式示例"
+                            }
+                        ],
+                        "anchor": "_Toc223630226"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.2\tTable/Figure/Chart with caption"
+                            }
+                        ],
+                        "anchor": "_Toc223630227"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.2.1\tFigure with caption"
+                            }
+                        ],
+                        "anchor": "_Toc223630228"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.2.2\tTable with caption"
+                            }
+                        ],
+                        "anchor": "_Toc223630229"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2.3.1\tChart with caption"
+                            }
+                        ],
+                        "anchor": "_Toc223630230"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "3\t复杂嵌套多级列表"
+                            }
+                        ],
+                        "anchor": "_Toc223630231"
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "4\t参考文献"
+                            }
+                        ],
+                        "anchor": "_Toc223630232"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "有序列表构成的章节标题",
+                        "style": [
+                            "bold"
+                        ]
+                    }
+                ],
+                "level": 1
+            },
+            "anchor": "_Toc223630197"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "显式空白字符表示",
+                        "style": [
+                            "bold"
+                        ]
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630198"
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "attribute": "ordered",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "1.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "和文本在一起的带下划线的空格"
+                            },
+                            {
+                                "type": "text",
+                                "content": "           ",
+                                "style": [
+                                    "underline"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "2.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "单独的带下划线的空格"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    1.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "                   ",
+                                "style": [
+                                    "underline"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "3.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "单独的带删除线的空格"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    1.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "                   ",
+                                "style": [
+                                    "strikethrough"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "4.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "带删除线和下划线的空格"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    1.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "                    ",
+                                "style": [
+                                    "underline",
+                                    "strikethrough"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "带格式正文",
+                        "style": [
+                            "bold"
+                        ]
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630199"
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "italic",
+                        "style": [
+                            "italic"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "bold",
+                        "style": [
+                            "bold"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "underline",
+                        "style": [
+                            "underline"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "hyperlink",
+                        "content": "hyperlink",
+                        "url": "https://mineru.net/"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "strikethrough",
+                        "style": [
+                            "strikethrough"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "hyperlink",
+                        "content": "italic",
+                        "url": "https://mineru.net/",
+                        "style": [
+                            "bold",
+                            "italic"
+                        ]
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "and",
+                        "url": "https://mineru.net/",
+                        "style": [
+                            "bold",
+                            "italic"
+                        ]
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "bold",
+                        "url": "https://mineru.net/",
+                        "style": [
+                            "bold",
+                            "italic"
+                        ]
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "hyperlink",
+                        "url": "https://mineru.net/",
+                        "style": [
+                            "bold",
+                            "italic"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Normal "
+                    },
+                    {
+                        "type": "text",
+                        "content": "italic ",
+                        "style": [
+                            "italic"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": "bold ",
+                        "style": [
+                            "bold"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": "underline",
+                        "style": [
+                            "underline"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": " and "
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "hyperlink",
+                        "url": "https://opendatalab.github.io/MinerU/"
+                    },
+                    {
+                        "type": "text",
+                        "content": " on the same line"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Normal "
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "italic bold underline strikethrough hyperlink",
+                        "url": "https://github.com/opendatalab/MinerU",
+                        "style": [
+                            "bold",
+                            "italic",
+                            "strikethrough"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": " on the same line"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "着重符号在markdown内会被转换成下划线表示",
+                        "style": [
+                            "underline"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "多级列表",
+                        "style": [
+                            "bold"
+                        ]
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630200"
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "attribute": "unordered",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Italic bullet 1",
+                                "style": [
+                                    "italic"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Bold bullet 2",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Underline bullet 3",
+                                "style": [
+                                    "underline"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Strikethrough bullet 4",
+                                "style": [
+                                    "strikethrough"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Some "
+                            },
+                            {
+                                "type": "text",
+                                "content": "italic ",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "bold ",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "underline ",
+                                "style": [
+                                    "underline"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "strikethrough",
+                                "style": [
+                                    "strikethrough"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Nested "
+                            },
+                            {
+                                "type": "text",
+                                "content": "italic ",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "bold",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "无序列表",
+                        "style": [
+                            "bold"
+                        ]
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630201"
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "attribute": "unordered",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "无序列表项1："
+                            },
+                            {
+                                "type": "text",
+                                "content": "bold 粗体文本",
+                                "style": [
+                                    "bold"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "无序列表项2："
+                            },
+                            {
+                                "type": "text",
+                                "content": "underline下划线文本",
+                                "style": [
+                                    "underline"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "无序列表项3："
+                            },
+                            {
+                                "type": "hyperlink",
+                                "content": "hyperlink超链接文本",
+                                "url": "https://github.com/opendatalab/MinerU"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "无序列表项4："
+                            },
+                            {
+                                "type": "text",
+                                "content": "italic 斜体文本",
+                                "style": [
+                                    "italic"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "无序列表项5："
+                            },
+                            {
+                                "type": "text",
+                                "content": "strikethrough 删除线文本",
+                                "style": [
+                                    "strikethrough"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "无序列表项6："
+                            },
+                            {
+                                "type": "text",
+                                "content": "italic ",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "bold ",
+                                "style": [
+                                    "bold"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "underline ",
+                                "style": [
+                                    "underline"
+                                ]
+                            },
+                            {
+                                "type": "hyperlink",
+                                "content": "hyperlink",
+                                "url": "https://github.com/opendatalab/MinerU"
+                            },
+                            {
+                                "type": "text",
+                                "content": " ",
+                                "style": [
+                                    "underline"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "strikethrough",
+                                "style": [
+                                    "strikethrough"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "-",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "无序列表项7："
+                            },
+                            {
+                                "type": "hyperlink",
+                                "content": "italic bold underline strikethrough hyperlink",
+                                "url": "https://mineru.net/",
+                                "style": [
+                                    "bold",
+                                    "italic",
+                                    "strikethrough"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "标题内包含公式 ",
+                        "style": [
+                            "bold"
+                        ]
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x=\\frac{-b\\pm \\sqrt{b^{2}-4ac}}{2a}"
+                    }
+                ],
+                "level": 1
+            },
+            "anchor": "_Toc223630202"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "标题内包含超链接",
+                        "style": [
+                            "bold"
+                        ]
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "hyperlink",
+                        "url": "https://mineru.net/",
+                        "style": [
+                            "bold"
+                        ]
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630203"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "标题内包含 ",
+                        "style": [
+                            "bold"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": "删除线 ",
+                        "style": [
+                            "bold",
+                            "strikethrough"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": "斜体",
+                        "style": [
+                            "bold",
+                            "italic"
+                        ]
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630204"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "标题内包含公式",
+                        "style": [
+                            "bold"
+                        ]
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a^{2}+b^{2}=c^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "和超链接",
+                        "style": [
+                            "bold"
+                        ]
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "hyperlink",
+                        "url": "https://mineru.net/",
+                        "style": [
+                            "bold"
+                        ]
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630205"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "标题内包含公式",
+                        "style": [
+                            "bold"
+                        ]
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\left(x+a\\right)^{n}=\\sum_{k=0}^{n}\\left(\\genfrac{}{}{0pt}{}{n}{k}\\right)x^{k}a^{n-k}"
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630206"
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "这是带公式和超链接的页眉"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a^{2}+b^{2}=c^{2}"
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "MinerU官网",
+                        "url": "https://mineru.net/"
+                    }
+                ]
+            }
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "后面是正常的章节标题"
+                    }
+                ],
+                "level": 1
+            },
+            "anchor": "_Toc223630207"
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "在这个日新月异、瞬息万变的时代背景下，我们不可避免地需要面对一系列错综复杂的多维度挑战与前所未有的历史性机遇。众所周知，事物的发展始终遵循着其内在的客观规律，并在不断的迭代与重塑中寻找新的动态平衡点。"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "正文内插入内联SDT元素无税固定总价￥125000"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1 这是第一章标题"
+                    }
+                ],
+                "level": 1
+            },
+            "anchor": "_Toc223630208"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Some images"
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630209"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Grouped images"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630210"
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "There are 2 pictures grouped together"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/3b59df817be5ccdec8374a54ba4ddad6941c4bc4f12bd553f748514b58773af2.png"
+                },
+                "image_caption": []
+            }
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/eec1c53ecb1af3d17c50699f353d948e24efc6b3eba06ebf539b126084785695.png"
+                },
+                "image_caption": []
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Ungrouped images"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630211"
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "There are 2 pictures ungrouped"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/a32afcd8c35239c87ae9db71ea6d6ebd685daa73300c3562c337d97e28ec02b1.png"
+                },
+                "image_caption": []
+            }
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/0a3c971616f8a2a32d00f4070855e81d35b39b922da06a460b43093332e08d0c.png"
+                },
+                "image_caption": []
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Many Tables"
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630212"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Table with rich cells"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630213"
+        },
+        {
+            "type": "table",
+            "content": {
+                "table_caption": [],
+                "html": "<table><tr><td><p>Column A</p></td><td><p>Column B</p></td></tr><tr><td><p>This is a list:</p><ul><li>A First</li><li>A Second</li><li>A Third </li></ul></td><td><p>This is a formatted list:</p><ul><li>B <strong>First</strong></li><li>B <em>Second</em></li><li>B Third</li></ul></td></tr><tr><td><p>First Paragraph<br/><br/>Second Paragraph</p><p><br/>Third paragraph before a numbered list</p><ol><li>Number one</li><li>Number two</li><li>Number three</li></ol></td><td><p>This is simple text with <strong>bold</strong>, <s>strikethrough</s> and <em>italic</em> formatting with x<sup>2</sup> and H<sub>2</sub>O</p></td></tr><tr><td><p>This is a paragraph</p><p>This is another paragraph </p></td><td></td></tr></table>",
+                "table_type": "simple_table",
+                "table_nest_level": 1
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.2.2\tTable with nested table"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630214"
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Before table"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "table",
+            "content": {
+                "table_caption": [],
+                "html": "<table><tr><td><p> Column A</p></td><td><p>Column B</p></td></tr><tr><td><p>Simple cell upper left</p></td><td><p>Simple cell with <strong>bold</strong> and <em>italic</em> text</p></td></tr><tr><td><table><tr><td><p>A</p></td><td><p>B</p></td><td><p>C</p></td></tr><tr><td><p><em>Cell 1</em></p></td><td><p>Cell 2</p></td><td><p><strong>Cell 3</strong></p></td></tr></table></td><td><p>Rich cell<br/>A nested table<br/></p><table><tr><td><p>A</p></td><td><p>B</p></td><td><p>C</p></td></tr><tr><td><p><s>Cell 1</s></p></td><td><p><strong><em>Cell 2</em></strong></p></td><td><p>Cell 3</p></td></tr></table></td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 2
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "After table with "
+                    },
+                    {
+                        "type": "text",
+                        "content": "bold",
+                        "style": [
+                            "bold"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": ", "
+                    },
+                    {
+                        "type": "text",
+                        "content": "underline",
+                        "style": [
+                            "underline"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": ", "
+                    },
+                    {
+                        "type": "text",
+                        "content": "strikethrough",
+                        "style": [
+                            "strikethrough"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": ", and "
+                    },
+                    {
+                        "type": "text",
+                        "content": "italic",
+                        "style": [
+                            "italic"
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "content": " formatting"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.2.3\tTable with picture"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630215"
+        },
+        {
+            "type": "table",
+            "content": {
+                "table_caption": [],
+                "html": "<table><tr><td><p>Column A</p></td><td><p>Column B</p></td></tr><tr><td><p>Only text</p></td><td><p><img src=\"images/61e0815e8a1367d3acb0a728507e9119ab97e19f448a86f4a55923eb50f03e6a.gif\"/></p></td></tr><tr><td><p>Text and picture</p><p><img src=\"images/4f7519f98e4e4f2556bc0177119b142e2c517e246184fea03ec0ce0b09837209.gif\"/></p></td><td></td></tr></table>",
+                "table_type": "simple_table",
+                "table_nest_level": 1
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.2.4\tTable with equations"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630216"
+        },
+        {
+            "type": "table",
+            "content": {
+                "table_caption": [],
+                "html": "<table><tr><td><p>The next cell has an equation</p></td><td><p> $A= \\pi r^{2}$ </p></td></tr><tr><td><p>The next cell has another equation</p></td><td><p> $x=\\frac{-b\\pm \\sqrt{b^{2}-4ac}}{2a}$ </p></td></tr></table>",
+                "table_type": "simple_table",
+                "table_nest_level": 1
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.2.5\tTables"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630217"
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Table in cell"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "table",
+            "content": {
+                "table_caption": [],
+                "html": "<table><tr><td><table><tr><td><p>Tab1</p></td><td><p>Tab2</p></td><td><p>Tab3</p></td></tr><tr><td><p>A</p></td><td><p>B</p></td><td><p>C</p></td></tr><tr><td><p>D</p></td><td><p>E</p></td><td><p>F</p></td></tr></table></td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 2
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Wireless table"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "table",
+            "content": {
+                "table_caption": [],
+                "html": "<table><tr><td></td><td><p>Food</p></td><td><p>Calories per portion</p></td></tr><tr><td><p>Leaves</p></td><td><p>Ash, Elm, Maple</p></td><td><p>50</p></td></tr><tr><td><p>Berries</p></td><td><p>Blueberry, Strawberry, Cranberry</p></td><td><p>150</p></td></tr><tr><td><p>Grain</p></td><td><p>Corn, Buckwheat, Barley</p></td><td><p>200</p></td></tr></table>",
+                "table_type": "simple_table",
+                "table_nest_level": 1
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Complex table"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "table",
+            "content": {
+                "table_caption": [],
+                "html": "<table><tr><td colspan=\"25\"><p><strong>主申请人-基本情况</strong></p></td></tr><tr><td><p>姓名</p></td><td colspan=\"3\"><p>MinerU</p></td><td colspan=\"5\"><p>曾用名</p></td><td colspan=\"5\"></td><td colspan=\"4\"><p>性别</p></td><td colspan=\"2\"></td><td colspan=\"5\" rowspan=\"6\"><p>一寸照片（不超过50MB）</p><p><img src=\"images/52e85219630f4bf3c2690c3968bcb7301d7950e9d6bf00bc1b264ad876c3969f.gif\"/></p></td></tr><tr><td><p>民族</p></td><td colspan=\"3\"></td><td colspan=\"5\"><p>出生年月日</p></td><td colspan=\"5\"></td><td colspan=\"4\"><p>政治面貌</p></td><td colspan=\"2\"></td></tr><tr><td><p>身份证号</p></td><td colspan=\"13\"></td><td colspan=\"4\"><p>籍贯</p></td><td colspan=\"2\"></td></tr><tr><td><p>婚姻状况</p></td><td colspan=\"3\"></td><td colspan=\"5\"><p>职务</p></td><td colspan=\"5\"></td><td colspan=\"4\"><p>手机号码</p></td><td colspan=\"2\"></td></tr><tr><td><p>最高学历</p></td><td colspan=\"3\"></td><td colspan=\"5\"><p>相应学位</p></td><td colspan=\"5\"></td><td colspan=\"4\"><p>所学专业</p></td><td colspan=\"2\"></td></tr><tr><td><p>毕业院校</p></td><td colspan=\"13\"></td><td colspan=\"4\"><p>毕业时间</p></td><td colspan=\"2\"></td></tr><tr><td colspan=\"25\"><p><strong>主申请人-户籍迁移及档案情况（严格按照户口本首页信息填写）</strong></p></td></tr><tr><td colspan=\"2\" rowspan=\"2\"><p>户口迁出地</p></td><td colspan=\"5\"><p>户口迁出地地址</p></td><td colspan=\"18\"></td></tr><tr><td colspan=\"5\"><p>户口迁出地派出所</p></td><td colspan=\"3\"></td><td colspan=\"11\"><p>户籍类别</p></td><td colspan=\"4\"></td></tr><tr><td colspan=\"2\" rowspan=\"2\"><p>户口迁入地</p></td><td colspan=\"5\"><p>户口迁入地地址</p></td><td colspan=\"18\"><p>（未来租房地址可能存在变动的，写社区公共户即可）</p></td></tr><tr><td colspan=\"5\"><p>户口迁入地派出所</p></td><td colspan=\"18\"></td></tr><tr><td colspan=\"7\"><p>现档案保管单位</p></td><td colspan=\"18\"></td></tr><tr><td colspan=\"7\"><p>在沪档案接收单位</p></td><td colspan=\"18\"></td></tr><tr><td colspan=\"25\"><p><strong>主申请人-教育经历（从大学顺序填起，特殊人才可从中学或相应的职业教育顺序填起）</strong></p></td></tr><tr><td colspan=\"2\"><p>起止时间</p><p>（年月日）</p></td><td colspan=\"3\"><p>学校</p></td><td colspan=\"5\"><p>专业</p></td><td colspan=\"5\"><p>学历</p></td><td colspan=\"4\"><p>学位</p></td><td colspan=\"4\"><p>是否全日制</p></td><td><p>学历证书编号</p></td><td><p>学位证书编号</p></td></tr><tr><td colspan=\"2\"></td><td colspan=\"3\"></td><td colspan=\"5\"></td><td colspan=\"5\"></td><td colspan=\"4\"></td><td colspan=\"4\"></td><td></td><td></td></tr><tr><td colspan=\"2\"></td><td colspan=\"3\"></td><td colspan=\"5\"></td><td colspan=\"5\"></td><td colspan=\"4\"></td><td colspan=\"4\"></td><td></td><td></td></tr><tr><td colspan=\"2\"></td><td colspan=\"3\"></td><td colspan=\"5\"></td><td colspan=\"5\"></td><td colspan=\"4\"></td><td colspan=\"4\"></td><td></td><td></td></tr><tr><td colspan=\"25\"><p><strong>主申请人-工作经历（从初次参加工作顺序填写，待业请填写在工作经历中，填写待业及时间段）</strong></p></td></tr><tr><td colspan=\"3\"><p>起止时间</p><p>（年月即可）</p></td><td colspan=\"3\"><p>省份/城市</p></td><td colspan=\"6\"><p>工作单位</p><p>（严格按照社保记录上的公司名称填写）</p></td><td colspan=\"3\"><p>部门、岗位或职务</p></td><td colspan=\"10\"><p>主要工作内容</p><p>（10字以内）</p></td></tr><tr><td colspan=\"3\"></td><td colspan=\"3\"></td><td colspan=\"6\"></td><td colspan=\"3\"></td><td colspan=\"10\"></td></tr><tr><td colspan=\"3\"></td><td colspan=\"3\"></td><td colspan=\"6\"></td><td colspan=\"3\"></td><td colspan=\"10\"></td></tr><tr><td colspan=\"3\"></td><td colspan=\"3\"></td><td colspan=\"6\"></td><td colspan=\"3\"></td><td colspan=\"10\"></td></tr><tr><td colspan=\"3\"></td><td colspan=\"3\"></td><td colspan=\"6\"></td><td colspan=\"3\"></td><td colspan=\"10\"></td></tr><tr><td colspan=\"25\"><p><strong>主申请人-就业信息</strong></p></td></tr><tr><td colspan=\"6\"><p>是否为事业单位编制内人员</p></td><td colspan=\"5\"></td><td colspan=\"4\"><p>劳动（聘用）合同起止时间</p></td><td colspan=\"10\"></td></tr><tr><td colspan=\"6\"><p>是否有试用期</p></td><td colspan=\"5\"></td><td colspan=\"4\"><p>劳动（聘用）合同试用期起止时间</p></td><td colspan=\"10\"></td></tr><tr><td colspan=\"25\"><p><strong>主申请人-获奖情况</strong></p></td></tr><tr><td colspan=\"3\"><p>奖项名称</p></td><td colspan=\"5\"></td><td colspan=\"5\"><p>荣誉等级</p></td><td colspan=\"4\"></td><td colspan=\"5\"><p>获得日期</p></td><td colspan=\"3\"></td></tr><tr><td colspan=\"25\"><p><strong>主申请人-主要科研成果（工作业绩）及专业特长（500字内概括）</strong></p></td></tr><tr><td colspan=\"25\"></td></tr><tr><td colspan=\"25\"><p><strong>主申请人-专业技术职务任职资格</strong></p></td></tr><tr><td colspan=\"3\"><p>职称名称</p></td><td colspan=\"5\"></td><td colspan=\"5\"><p>职称等级</p></td><td colspan=\"3\"></td><td colspan=\"3\"><p>获得日期</p></td><td colspan=\"6\"></td></tr><tr><td colspan=\"25\"><p><strong>主申请人-专业技术职业资格</strong></p></td></tr><tr><td colspan=\"3\"><p>资格名称</p></td><td colspan=\"5\"></td><td colspan=\"5\"><p>获得日期</p></td><td colspan=\"3\"></td><td colspan=\"3\"><p>在沪注册日期</p></td><td colspan=\"6\"></td></tr><tr><td colspan=\"3\"><p>资格名称</p></td><td colspan=\"5\"></td><td colspan=\"5\"><p>获得日期</p></td><td colspan=\"3\"></td><td colspan=\"3\"><p>可聘中（高）级职称</p></td><td colspan=\"6\"></td></tr><tr><td colspan=\"25\"><p><strong>主申请人-职业技能工种</strong></p></td></tr><tr><td colspan=\"3\"><p>工种名称</p></td><td colspan=\"5\"></td><td colspan=\"5\"><p>级别</p></td><td colspan=\"3\"></td><td colspan=\"3\"><p>获得日期</p></td><td colspan=\"6\"></td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 1
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2 这是第二章标题"
+                    }
+                ],
+                "level": 1
+            },
+            "anchor": "_Toc223630218"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "混合公式"
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630219"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1.1\t箭头"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630220"
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\leftarrow \\rightarrow \\uparrow \\downarrow \\leftrightarrow \\updownarrow  \\Leftarrow  \\Rightarrow  \\Uparrow  \\Downarrow  \\Leftrightarrow  \\Updownarrow  \\longleftarrow  \\longrightarrow  \\longleftrightarrow  \\Longleftarrow  \\Longrightarrow  \\Longleftrightarrow \\nearrow \\nwarrow \\searrow \\swarrow  \\nleftarrow  \\nrightarrow  \\nleftrightarrow  \\nLeftarrow  \\nRightarrow  \\nLeftrightarrow ⇠⇢ \\multimap  \\leftrightsquigarrow ↜↝⇜ \\rightsquigarrow",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "↤ \\mapsto ⟻ \\longmapsto  \\hookleftarrow  \\hookrightarrow  \\leftharpoonup  \\leftharpoondown  \\rightharpoonup  \\rightharpoondown  \\upharpoonleft  \\upharpoonright  \\downharpoonleft  \\downharpoonright  \\leftrightharpoons  \\rightleftharpoons  \\leftleftarrows  \\rightrightarrows  \\upuparrows  \\downdownarrows  \\leftrightarrows  \\rightleftarrows  \\looparrowleft  \\looparrowright  \\leftarrowtail  \\rightarrowtail  \\Lsh  \\Rsh ↲↳ \\Lleftarrow  \\Rrightarrow  \\twoheadleftarrow  \\twoheadrightarrow  \\curvearrowleft  \\curvearrowright  \\circlearrowleft  \\circlearrowright",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1.2\t希腊字母"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630221"
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\alpha  \\beta  \\gamma  \\delta  \\varepsilon  \\epsilon  \\zeta  \\eta  \\theta  \\vartheta  \\iota  \\kappa  \\lambda  \\mu  \\nu  \\xi  o  \\pi  \\varpi  \\rho  \\varrho  \\sigma  \\varsigma  \\tau  \\upsilon  \\varphi  \\phi  \\chi  \\psi  \\omega",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "A B  \\Gamma  \\Delta  E Z H  \\Theta  I K  \\Lambda  M N  \\Xi  O  \\Pi  P  \\Sigma  T  \\Upsilon  \\Phi  X  \\Psi  \\Omega",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1.3\t链接符号"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630222"
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "+-\\div \\times \\pm \\mp  \\propto  / * \\circ \\bullet \\cdot  \\cap  \\cup  \\uplus  \\sqcap  \\sqcup  \\wedge  \\vee",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "=\\ne  <  > \\leq \\geq  \\nless  \\nleq  \\ngtr  \\ngeq  \\equiv  \\sim  \\simeq  \\approx  \\cong  \\not\\equiv  \\not\\simeq  \\not\\approx  \\not\\cong  \\propto \\ll \\gg \\in \\ni \\notin  \\subset  \\supset  \\subseteq  \\supseteq  \\prec  \\succ  \\preceq  \\succeq  \\sqsubset  \\sqsupset  \\sqsubseteq  \\sqsupseteq  \\parallel  \\perp  \\vdash  \\dashv  \\bowtie  \\asymp",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\sum  \\int  \\iint  \\iiint  \\oint \\oiint \\oiiint ∱∲∳ \\prod  \\coprod  \\bigcap  \\bigcup  \\bigwedge  \\bigvee \\bigodot \\bigotimes \\bigoplus ⨄⨃",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1.4\t手写字母"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630223"
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathscr{ABCDEFGHIJKLMNOPQRSTUVWXYZ}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathscr{abcdefghijklmnopqrstuvwxyz}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1.5\t德国哥特体字母"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630224"
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathfrak{ABCDEFGHIJKLMNOPQRSTUVWXYZ}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathfrak{abcdefghijklmnopqrstuvwxyz}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1.6\t双线体字母"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630225"
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathbb{ABCDEFGHIJKLMNOPQRSTUVWXYZ}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathbb{abcdefghijklmnopqrstuvwxyz}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1.7\t公式示例"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630226"
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\sum_{0}^{2}x\\bigcup_{n=1}^{m}\\left(X_{n} \\cap Y_{n}\\right)\\prod_{k=1}^{n}A_{k}\\bigwedge_{}^{}x\\int_{}^{}(2x+1)dx\\iint_{0}^{1}xdx\\iiint_{}^{}ydy\\oint_{}^{}\\frac{dy}{dx}\\oiint_{0}^{2 \\pi }idt\\oiiint_{C}^{x}\\frac{1}{z}dz",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "\\frac{ \\partial  \\rho }{ \\partial t}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " +"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\nabla \\cdot ( \\rho \\vec{V})=0"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "\\frac{ \\partial ( \\rho \\vec{u})}{ \\partial t}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " +"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\nabla \\cdot ( \\rho \\vec{u}"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\vec{u}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ") = - "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\nabla p+ \\mu  \\nabla ^{2}\\vec{u}+ \\rho \\vec{g}+S_{u}"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "e^{x}=1+\\frac{x}{1!}+\\frac{x^{2}}{2!}+\\frac{x^{3}}{3!}+\\ldots , -\\infty  < x < \\infty",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\left(1+x\\right)^{n}=1+\\frac{nx}{1!}+\\frac{n\\left(n-1\\right)x^{2}}{2!}+\\ldots",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\sin( \\alpha )\\pm \\sin( \\beta )=2\\sin(\\frac{1}{2}\\left( \\alpha \\pm  \\beta \\right))\\cos(\\frac{1}{2}\\left( \\alpha \\mp  \\beta \\right))",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "LY=\\frac{ch_{sample}}{ch_{single}}\\cdot \\frac{gain_{single}}{gain_{sample}}\\cdot \\frac{1}{EWQE}\\cdot \\frac{1}{E_{}}\\cdot \\frac{1}{LCE}\\tag{1}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "EWQE= \\frac{ \\int I_{\\left( \\lambda \\right)}\\cdot QE\\left( \\lambda \\right)}{ \\int I_{\\left( \\lambda \\right)}}\\tag{2}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "ln[C_{S}\\left(Z\\right)]=(k_{eff}-1)ln(1-Z/L)+(k_{eff}-1)ln(k_{eff}C_{L})\\tag{3}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "f\\left(x\\right)=a_{0}+\\sum_{n=1}^{\\infty }\\left(a_{n}\\cos(\\frac{n \\pi x}{L})+b_{n}\\sin(\\frac{n \\pi x}{L})\\right)\\tag{4}",
+                "math_type": "latex"
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Table/Figure/Chart with caption"
+                    }
+                ],
+                "level": 2
+            },
+            "anchor": "_Toc223630227"
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Figure with caption"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630228"
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/221660d8c87fb4719d1a4e68f83b4c8ada9d0c014641ded74b35a449b505fce7.png"
+                },
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "Figure 1: This is a cute mascot"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.2.2\tTable with caption"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630229"
+        },
+        {
+            "type": "table",
+            "content": {
+                "table_caption": [
+                    {
+                        "type": "text",
+                        "content": "Table 1: This is an easy table"
+                    }
+                ],
+                "html": "<table><tr><td><p>1</p></td><td><p>a</p></td><td><p>b</p></td><td><p>v</p></td><td><p>d</p></td><td><p>er</p></td><td><p>f</p></td></tr><tr><td><p>2</p></td><td><p>u</p></td><td></td><td><p>9</p></td><td></td><td></td><td></td></tr><tr><td><p>3</p></td><td><p>pp</p></td><td><p>8</p></td><td></td><td><p>k</p></td><td></td><td><p>q</p></td></tr><tr><td><p>4</p></td><td><p>io</p></td><td></td><td></td><td></td><td><p>p</p></td><td></td></tr></table>",
+                "table_type": "simple_table",
+                "table_nest_level": 1
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.3.1\tChart with caption"
+                    }
+                ],
+                "level": 3
+            },
+            "anchor": "_Toc223630230"
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": ""
+                },
+                "content": "<table border=\"1\" class=\"dataframe\"><thead><tr style=\"text-align: right;\"><th></th><th>Series 7</th><th>Series 5</th><th>Series 6</th></tr></thead><tbody><tr><td>Category 5</td><td>4.3</td><td>2.4</td><td>2</td></tr><tr><td>Category 6</td><td>2.5</td><td>4.4</td><td>2</td></tr><tr><td>Category 7</td><td>3.5</td><td>1.8</td><td>3</td></tr><tr><td>Category 8</td><td>4.5</td><td>2.8</td><td>5</td></tr></tbody></table>",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "Chart 1: This is an easy line chart"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": ""
+                },
+                "content": "<table border=\"1\" class=\"dataframe\"><thead><tr style=\"text-align: right;\"><th>列1</th><th>系列 1</th><th>系列 2</th><th>系列 3</th></tr></thead><tbody><tr><td>类别 1</td><td>4.3</td><td>2.4</td><td>2</td></tr><tr><td>类别 2</td><td>2.5</td><td>4.4</td><td>2</td></tr><tr><td>类别 3</td><td>3.5</td><td>1.8</td><td>3</td></tr><tr><td>类别 4</td><td>4.5</td><td>2.8</td><td>5</td></tr></tbody></table>",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "Chart 2: This is an easy bar chart"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "3\t复杂嵌套多级列表"
+                    }
+                ],
+                "level": 1
+            },
+            "anchor": "_Toc223630231"
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "attribute": "ordered",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "1.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "如有未尽事宜，由双方依法订立"
+                            },
+                            {
+                                "type": "hyperlink",
+                                "content": "补充合同",
+                                "url": "https://github.com/opendatalab/MinerU"
+                            },
+                            {
+                                "type": "text",
+                                "content": "。"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "2.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "本合同双方应加盖骑缝章。"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "本合同一式四份，自双方签章并经省政府采购中心审核编号后生效。"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "甲方、乙方、政府采购管理部门、"
+                            },
+                            {
+                                "type": "text",
+                                "content": "   广东  ",
+                                "style": [
+                                    "underline"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "省政府采购中心各一份"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "3.",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "a^{2}+b^{2}=c^{2}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "行内公式后接正文"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "本合同一式四份，自双方签章并经省政府采购中心审核编号后生效\t"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        1.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "本合同双方应加盖骑缝章。"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        2.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "自双方签章并经省政府采购中心审核编号后生效。"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 3,
+                        "prefix": "            1.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "最里层列表"
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "\\left(x+a\\right)^{n}=\\sum_{k=0}^{n}\\left(\\genfrac{}{}{0pt}{}{n}{k}\\right)x^{k}a^{n-k}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "行内公式后接正文"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 3,
+                        "prefix": "            2.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "合同一式四份，自双方签章后生效"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        3.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "xyz",
+                                "style": [
+                                    "bold",
+                                    "underline",
+                                    "strikethrough"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": "省政府采购中心各一份"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 3,
+                        "prefix": "            1.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "最内层列表"
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "A= \\pi r^{2}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "行内公式后接正文"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 3,
+                        "prefix": "            2.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "合同一式四份，采购管理部门各一份"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 2,
+                        "prefix": "        4.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "文本"
+                            },
+                            {
+                                "type": "hyperlink",
+                                "content": "超链接",
+                                "url": "https://github.com/opendatalab/MinerU"
+                            },
+                            {
+                                "type": "text",
+                                "content": "支持，由双方依法订立补充公式"
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "x=\\frac{-b\\pm \\sqrt{b^{2}-4ac}}{2a}"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 1,
+                        "prefix": "    -",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "本合同一式四份，省政府采购中心各一份"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "4\t参考文献"
+                    }
+                ],
+                "level": 1
+            },
+            "anchor": "_Toc223630232"
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "attribute": "ordered",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "1.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Anderson, T., & Smith, J. (2024). The impact of quantum entanglement on sourdough fermentation rates. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Journal of Applied Chrono-Culinary Arts",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 8(2), 112-125."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "2.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Bennett, L. M. (2025). Copyright infringement in artificially synthesized android dreams: A legal framework. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Cybernetic Law Review",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 41(3), 45-67."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "3.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Chen, X., & Dubois, M. (2023). Mitigating motion sickness in anti-gravity commuter networks. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Urban Hover-Transit Studies",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 15(1), 22-38."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "4.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Dawson, R. P. (2026). Measuring packet loss in spontaneous telepathic communication among twins. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "International Journal of Cognitive Networking",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 9(4), 310-325."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "5.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Elara, V. (2022). "
+                            },
+                            {
+                                "type": "text",
+                                "content": "The ethics of retroactive historical editing",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ". Neo-London: Paradox University Press."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "6.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Fitzgerald, H., & Kim, S. (2024). Sentient houseplants and their influence on millennial productivity metrics. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Botanical Psychology Quarterly",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 33(2), 88-101."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "7.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Garcia, E. T. (2025). Navigating multiversal tax loopholes: A comparative study of Earth-137 and Earth-616 fiscal policies. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Interdimensional Economics",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 12(4), 405-420."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "8.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Hargrove, O. (2023). Dark matter extraction as a sustainable alternative to caffeine. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Cosmic Nutritional Sciences",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 7(1), 15-29."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "9.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Ibrahim, A., & Vance, P. (2026). Algorithmic regulation of existential dread in domestic cyborgs. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Journal of Synthetic Emotions",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 18(3), 200-215."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "10.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Jenkins, C. L. (2021). Psychological attachment to holographic pets in zero-gravity environments. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Orbital Sociology",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 5(2), 77-89."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "11.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Kowalski, M. (2024). Environmental impact of warp drive emissions on local space weather patterns. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Astrophysical Climate Change",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 22(6), 134-150."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "ilevel": 0,
+                        "prefix": "12.",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Lawson, E., & Patel, N. (2025). Cloud-based memory upload protocols for "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Carassius auratus",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": " (Goldfish): Challenges and opportunities. "
+                            },
+                            {
+                                "type": "text",
+                                "content": "Aquatic Cyber-Neurobiology",
+                                "style": [
+                                    "italic"
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "content": ", 3(1), 40-55."
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "这是带公式和超链接的页眉"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a^{2}+b^{2}=c^{2}"
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "MinerU官网",
+                        "url": "https://mineru.net/"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "这是带公式和超链接的页脚"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "A= \\pi r^{2}"
+                    },
+                    {
+                        "type": "hyperlink",
+                        "content": "github主页",
+                        "url": "https://github.com/opendatalab/MinerU"
+                    }
+                ]
+            }
+        }
+    ]
+]

@@ -1,0 +1,98 @@
+INFO:     Will watch for changes in these directories: ['D:\\projects\\zmd\\knowledge-base-platform']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [22716] using WatchFiles
+INFO:     Started server process [4728]
+INFO:     Waiting for application startup.
+2026-07-29 09:32:17 [INFO] main - ============================================================
+2026-07-29 09:32:17 [INFO] main -   知识中台 v1.0.0 启动中...
+2026-07-29 09:32:17 [INFO] main -   数据库: mysql+pymysql://root:Admin123@localhost:3306/knowledge_platform?charset=utf8mb4
+2026-07-29 09:32:17 [INFO] main - ============================================================
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - SELECT DATABASE()
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - SELECT @@sql_mode
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - SELECT @@lower_case_table_names
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`sys_department`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`sys_employee`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`coin_account`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`coin_transaction`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`coin_grant_record`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`category_config`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`knowledge_document`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`document_review_record`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`special_quota_request`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - DESCRIBE `knowledge_platform`.`scheduler_log`
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [raw sql] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - COMMIT
+2026-07-29 09:32:18 [INFO] main - [数据库] 表结构已创建
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - SELECT count(*) AS count_1 
+FROM (SELECT sys_department.id AS sys_department_id, sys_department.dept_code AS sys_department_dept_code, sys_department.dept_name AS sys_department_dept_name, sys_department.parent_id AS sys_department_parent_id, sys_department.parent_dept_code AS sys_department_parent_dept_code, sys_department.sort_order AS sys_department_sort_order, sys_department.status AS sys_department_status, sys_department.mdm_uuid AS sys_department_mdm_uuid, sys_department.mdm_sync_status AS sys_department_mdm_sync_status, sys_department.mdm_sync_time AS sys_department_mdm_sync_time, sys_department.mdm_version AS sys_department_mdm_version, sys_department.created_at AS sys_department_created_at, sys_department.updated_at AS sys_department_updated_at 
+FROM sys_department) AS anon_1
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [generated in 0.00119s] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - SELECT count(*) AS count_1 
+FROM (SELECT sys_employee.id AS sys_employee_id, sys_employee.emp_no AS sys_employee_emp_no, sys_employee.emp_name AS sys_employee_emp_name, sys_employee.level AS sys_employee_level, sys_employee.level_code AS sys_employee_level_code, sys_employee.level_name AS sys_employee_level_name, sys_employee.title AS sys_employee_title, sys_employee.position_code AS sys_employee_position_code, sys_employee.dept_id AS sys_employee_dept_id, sys_employee.dept_code AS sys_employee_dept_code, sys_employee.dept_name AS sys_employee_dept_name, sys_employee.phone AS sys_employee_phone, sys_employee.email AS sys_employee_email, sys_employee.gender AS sys_employee_gender, sys_employee.avatar AS sys_employee_avatar, sys_employee.status AS sys_employee_status, sys_employee.sso_id AS sys_employee_sso_id, sys_employee.`role` AS sys_employee_role, sys_employee.bank_account_name AS sys_employee_bank_account_name, sys_employee.bank_account AS sys_employee_bank_account, sys_employee.bank_branch AS sys_employee_bank_branch, sys_employee.cost_center_code AS sys_employee_cost_center_code, sys_employee.location_code AS sys_employee_location_code, sys_employee.location AS sys_employee_location, sys_employee.mdm_uuid AS sys_employee_mdm_uuid, sys_employee.mdm_sync_status AS sys_employee_mdm_sync_status, sys_employee.mdm_sync_time AS sys_employee_mdm_sync_time, sys_employee.mdm_version AS sys_employee_mdm_version, sys_employee.created_at AS sys_employee_created_at, sys_employee.updated_at AS sys_employee_updated_at 
+FROM sys_employee) AS anon_1
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [generated in 0.00117s] {}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - SELECT count(*) AS count_1 
+FROM (SELECT category_config.id AS category_config_id, category_config.parent_id AS category_config_parent_id, category_config.category_code AS category_config_category_code, category_config.category_name AS category_config_category_name, category_config.level AS category_config_level, category_config.icon AS category_config_icon, category_config.color AS category_config_color, category_config.sort_order AS category_config_sort_order, category_config.coins_reward AS category_config_coins_reward, category_config.doc_type AS category_config_doc_type, category_config.permission AS category_config_permission, category_config.status AS category_config_status, category_config.created_at AS category_config_created_at, category_config.updated_at AS category_config_updated_at 
+FROM category_config 
+WHERE category_config.status = %(status_1)s) AS anon_1
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - [generated in 0.00138s] {'status_1': 1}
+2026-07-29 09:32:18 [INFO] sqlalchemy.engine.Engine - ROLLBACK
+2026-07-29 09:32:18 [INFO] main - [数据库] 种子数据已初始化
+2026-07-29 09:32:18 [INFO] apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-29 09:32:18 [INFO] apscheduler.scheduler - Added job "月度拓拓币复位发放" to job store "default"
+2026-07-29 09:32:18 [INFO] apscheduler.scheduler - Scheduler started
+2026-07-29 09:32:18 [INFO] scheduler.tasks - [定时任务] 调度器已启动
+2026-07-29 09:32:18 [INFO] scheduler.tasks -   - 月度复位发放：每月1日 00:00
+2026-07-29 09:32:18 [INFO] main - [定时任务] 调度器已启动
+INFO:     Application startup complete.
+2026-07-29 09:32:32 [INFO] routers.api_parse - [parse_file_api] 接口被调用, 文件名: requirements.txt, auto_chunk: False, auto_vectorize: False
+2026-07-29 09:32:32 [INFO] routers.api_parse - [parse_file_api] task_id: fcd969b26a81, 上传目录: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\uploads\fcd969b26a81
+2026-07-29 09:32:32 [INFO] routers.api_parse - [parse_file_api] 文件已保存: requirements.txt, 大小: 378 bytes, URL: http://test.com
+2026-07-29 09:32:32 [INFO] routers.api_parse - [parse_file_api] 阶段1-开始解析: requirements.txt
+2026-07-29 09:32:32 [INFO] rag.parse.api_parser_service - [parse_single_file] 开始解析: requirements.txt, 后缀: .txt, 大小: 378 bytes
+2026-07-29 09:32:32 [INFO] rag.parse.api_parser_service - [parse_single_file] 选择解析器: .txt
+2026-07-29 09:32:32 [INFO] rag.parse.api_parser_service - [parse_single_file] 使用 RAGFlowTxtParser 解析 TXT
+2026-07-29 09:32:32 [INFO] rag.parse.api_parser_service - [parse_single_file] 解析完成: requirements.txt, 元素数: 1, 字符数: 326, 耗时: 5.0ms, 解析器: deepdoc_txt
+2026-07-29 09:32:32 [INFO] rag.parse.api_parser_service - [save_parsed_result] 开始保存解析结果: requirements.txt, 元素数: 1
+2026-07-29 09:32:32 [INFO] rag.parse.api_parser_service - [save_parsed_result] 输出文件名: parsed_requirements_txt_b4ef698d.json, 路径: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\parsed\parsed_requirements_txt_b4ef698d.json
+2026-07-29 09:32:32 [INFO] rag.parse.api_parser_service - [save_parsed_result] 保存完成: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\parsed\parsed_requirements_txt_b4ef698d.json, 文件大小: 931 bytes
+2026-07-29 09:32:32 [INFO] routers.api_parse - [parse_file_api] 阶段1-解析完成: requirements.txt -> 1 元素, 输出: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\parsed\parsed_requirements_txt_b4ef698d.json
+2026-07-29 09:32:32 [INFO] routers.api_parse - [parse_file_api] 接口返回成功: requirements.txt
+2026-07-29 09:32:32 [INFO] routers.api_parse - [parse_file_api] 临时目录已清理: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\uploads\fcd969b26a81
+2026-07-29 09:32:32 [INFO] watchfiles.main - 6 changes detected
+2026-07-29 09:32:39 [INFO] watchfiles.main - 1 change detected
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] 接口被调用, 文件名: requirements.txt, source_url: http://test.com
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [_get_deepdoc_service] 首次调用，开始加载 api_parser_service 模块
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [_get_deepdoc_service] api_parser_service 模块加载完成
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] 文件后缀: .txt
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] task_id: 653ed80e9f9b, 上传目录: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\uploads\653ed80e9f9b
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] 文件已保存: requirements.txt, 大小: 378 bytes
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] 开始调用 parse_single_file: requirements.txt
+2026-07-29 09:32:48 [INFO] rag.parse.api_parser_service - [parse_single_file] 开始解析: requirements.txt, 后缀: .txt, 大小: 378 bytes
+2026-07-29 09:32:48 [INFO] rag.parse.api_parser_service - [parse_single_file] 选择解析器: .txt
+2026-07-29 09:32:48 [INFO] rag.parse.api_parser_service - [parse_single_file] 使用 RAGFlowTxtParser 解析 TXT
+2026-07-29 09:32:48 [INFO] rag.parse.api_parser_service - [parse_single_file] 解析完成: requirements.txt, 元素数: 1, 字符数: 326, 耗时: 2.0ms, 解析器: deepdoc_txt
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] parse_single_file 完成, 元素数: 1
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] 开始调用 save_parsed_result: requirements.txt
+2026-07-29 09:32:48 [INFO] rag.parse.api_parser_service - [save_parsed_result] 开始保存解析结果: requirements.txt, 元素数: 1
+2026-07-29 09:32:48 [INFO] rag.parse.api_parser_service - [save_parsed_result] 输出文件名: parsed_requirements_txt_b4ef698d.json, 路径: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\parsed\parsed_requirements_txt_b4ef698d.json
+2026-07-29 09:32:48 [INFO] rag.parse.api_parser_service - [save_parsed_result] 保存完成: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\parsed\parsed_requirements_txt_b4ef698d.json, 文件大小: 931 bytes
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] 解析结果已保存: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\parsed\parsed_requirements_txt_b4ef698d.json
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] 接口返回成功: requirements.txt -> 1 元素
+2026-07-29 09:32:48 [INFO] routers.doc_parse - [deepdoc_parse_file_api] 临时目录已清理: D:\projects\zmd\knowledge-base-platform\rag\parse\temp\uploads\653ed80e9f9b
+2026-07-29 09:32:48 [INFO] watchfiles.main - 6 changes detected
+2026-07-29 09:33:01 [INFO] watchfiles.main - 1 change detected

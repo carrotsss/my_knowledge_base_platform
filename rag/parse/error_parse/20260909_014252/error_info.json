@@ -1,0 +1,11 @@
+{
+  "file_name": "test.pdf",
+  "file_path": "D:\\projects\\zmd\\knowledge-base-platform\\rag\\parse\\temp\\uploads\\upload_37d3f4ca2b01\\test.pdf",
+  "file_ext": ".pdf",
+  "file_size": 21,
+  "source_url": "",
+  "error_time": "2026-09-09T01:42:52.170703",
+  "error_type": "PdfminerException",
+  "error_message": "No /Root object! - Is this really a PDF?",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\Python\\Python312\\Lib\\site-packages\\pdfplumber\\pdf.py\", line 50, in __init__\n    self.doc = PDFDocument(PDFParser(stream), password=password or \"\")\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Python\\Python312\\Lib\\site-packages\\pdfminer\\pdfdocument.py\", line 741, in __init__\n    raise PDFSyntaxError(\"No /Root object! - Is this really a PDF?\")\npdfminer.pdfparser.PDFSyntaxError: No /Root object! - Is this really a PDF?\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"D:\\projects\\zmd\\knowledge-base-platform\\rag\\parse\\api_parser_service.py\", line 498, in parse_single_file\n    elements, parser_name = parse_pdf(file_path)\n                            ^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\projects\\zmd\\knowledge-base-platform\\rag\\parse\\api_parser_service.py\", line 251, in parse_pdf\n    with pdfplumber.open(str(file_path)) as pdf:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Python\\Python312\\Lib\\site-packages\\pdfplumber\\pdf.py\", line 107, in open\n    return cls(\n           ^^^^\n  File \"D:\\Python\\Python312\\Lib\\site-packages\\pdfplumber\\pdf.py\", line 52, in __init__\n    raise PdfminerException(e)\npdfplumber.utils.exceptions.PdfminerException: No /Root object! - Is this really a PDF?\n"
+}

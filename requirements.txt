@@ -1,0 +1,31 @@
+# Web 框架
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# 数据校验
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# 数据库
+sqlalchemy==2.0.35
+pymysql==1.1.1
+
+# 认证
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.12
+
+# 定时任务
+apscheduler==3.10.4
+
+# HTTP 客户端 (SSO/ESB 对接)
+httpx==0.27.2
+
+# 向量数据库
+qdrant-client>=1.18.0
+
+# Office 文档解析
+python-pptx>=1.0.2
+python-docx>=1.2.0
+openpyxl>=3.1.5
+lxml>=6.1.1
+xlrd>=2.0.2

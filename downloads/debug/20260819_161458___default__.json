@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "query": "测试",
+    "session_id": "__default__",
+    "top_k": 20,
+    "sources": [
+      "vector",
+      "es",
+      "graph_rag"
+    ],
+    "enable_sub_queries": false,
+    "timestamp": "2026-08-19 16:14:58"
+  },
+  "planner": {
+    "plan_summary": "直接检索（子查询已关闭）",
+    "sub_queries": [
+      "测试"
+    ]
+  },
+  "retrieval": {
+    "total_chunks": 0,
+    "source_stats": {
+      "vector": 0,
+      "es": 0,
+      "graph_rag": 0
+    },
+    "final_source_stats": {},
+    "chunks": []
+  },
+  "prompt": {
+    "system_prompt": "",
+    "context_length": 0,
+    "user_query": "测试"
+  },
+  "answer": "抱歉，未在知识库中检索到与您问题相关的内容。请尝试换个方式提问。",
+  "citations": [],
+  "all_sources": [],
+  "images": []
+}

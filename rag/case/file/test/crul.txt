@@ -1,0 +1,38 @@
+curl -X POST "http://localhost:9012/api/deepdoc-parse/parse_file" \
+  -F "file=@/root/bcw/pj/关于单位有关人员组织实施盗窃行为如何适用法律问题的批复.pdf" \
+  -F "source_url=http://example.com/test.pdf" \
+  -F "auto_chunk=true" \
+  -F "auto_vectorize=true" \
+  -F "file_id=test_file_001"
+
+# 3. 完整参数测试
+curl -X POST "http://localhost:8000/api/mineru-es/parse_and_import" \
+  -F "file=@/root/bcw/pj/关于单位有关人员组织实施盗窃行为如何适用法律问题的批复.pdf" \
+  -F "doc_name=关于单位有关人员组织实施盗窃行为如何适用法律问题的批复" \
+  -F "rebuild_es=false" \
+  -F "import_father=true" \
+  -F "import_fine=true"
+
+
+curl -X POST "http://localhost:9012/api/rag/vector_search/search" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "纪要",
+    "collection_name": "api_semantic_chunks_1024",
+    "strategy": "fusion",
+    "use_llm": true,
+    "top_k": 10,
+    "kw_method": "jieba"
+  }'
+
+
+
+curl -X POST "http://localhost:9012/api/rag/es_search/search" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "会议纪要",
+    "mode": "fine",
+    "top_k": 5,
+    "context_profile": "medium"
+  }'
+

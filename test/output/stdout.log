@@ -1,0 +1,47 @@
+2026-07-29 09:32:18,004 INFO sqlalchemy.engine.Engine SELECT DATABASE()
+2026-07-29 09:32:18,005 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,007 INFO sqlalchemy.engine.Engine SELECT @@sql_mode
+2026-07-29 09:32:18,008 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,010 INFO sqlalchemy.engine.Engine SELECT @@lower_case_table_names
+2026-07-29 09:32:18,011 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,013 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-07-29 09:32:18,015 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`sys_department`
+2026-07-29 09:32:18,016 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,020 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`sys_employee`
+2026-07-29 09:32:18,021 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,024 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`coin_account`
+2026-07-29 09:32:18,025 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,028 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`coin_transaction`
+2026-07-29 09:32:18,028 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,031 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`coin_grant_record`
+2026-07-29 09:32:18,032 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,035 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`category_config`
+2026-07-29 09:32:18,036 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,039 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`knowledge_document`
+2026-07-29 09:32:18,040 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,042 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`document_review_record`
+2026-07-29 09:32:18,043 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,047 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`special_quota_request`
+2026-07-29 09:32:18,047 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,050 INFO sqlalchemy.engine.Engine DESCRIBE `knowledge_platform`.`scheduler_log`
+2026-07-29 09:32:18,051 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-07-29 09:32:18,055 INFO sqlalchemy.engine.Engine COMMIT
+2026-07-29 09:32:18,109 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-07-29 09:32:18,118 INFO sqlalchemy.engine.Engine SELECT count(*) AS count_1 
+FROM (SELECT sys_department.id AS sys_department_id, sys_department.dept_code AS sys_department_dept_code, sys_department.dept_name AS sys_department_dept_name, sys_department.parent_id AS sys_department_parent_id, sys_department.parent_dept_code AS sys_department_parent_dept_code, sys_department.sort_order AS sys_department_sort_order, sys_department.status AS sys_department_status, sys_department.mdm_uuid AS sys_department_mdm_uuid, sys_department.mdm_sync_status AS sys_department_mdm_sync_status, sys_department.mdm_sync_time AS sys_department_mdm_sync_time, sys_department.mdm_version AS sys_department_mdm_version, sys_department.created_at AS sys_department_created_at, sys_department.updated_at AS sys_department_updated_at 
+FROM sys_department) AS anon_1
+2026-07-29 09:32:18,119 INFO sqlalchemy.engine.Engine [generated in 0.00119s] {}
+2026-07-29 09:32:18,129 INFO sqlalchemy.engine.Engine SELECT count(*) AS count_1 
+FROM (SELECT sys_employee.id AS sys_employee_id, sys_employee.emp_no AS sys_employee_emp_no, sys_employee.emp_name AS sys_employee_emp_name, sys_employee.level AS sys_employee_level, sys_employee.level_code AS sys_employee_level_code, sys_employee.level_name AS sys_employee_level_name, sys_employee.title AS sys_employee_title, sys_employee.position_code AS sys_employee_position_code, sys_employee.dept_id AS sys_employee_dept_id, sys_employee.dept_code AS sys_employee_dept_code, sys_employee.dept_name AS sys_employee_dept_name, sys_employee.phone AS sys_employee_phone, sys_employee.email AS sys_employee_email, sys_employee.gender AS sys_employee_gender, sys_employee.avatar AS sys_employee_avatar, sys_employee.status AS sys_employee_status, sys_employee.sso_id AS sys_employee_sso_id, sys_employee.`role` AS sys_employee_role, sys_employee.bank_account_name AS sys_employee_bank_account_name, sys_employee.bank_account AS sys_employee_bank_account, sys_employee.bank_branch AS sys_employee_bank_branch, sys_employee.cost_center_code AS sys_employee_cost_center_code, sys_employee.location_code AS sys_employee_location_code, sys_employee.location AS sys_employee_location, sys_employee.mdm_uuid AS sys_employee_mdm_uuid, sys_employee.mdm_sync_status AS sys_employee_mdm_sync_status, sys_employee.mdm_sync_time AS sys_employee_mdm_sync_time, sys_employee.mdm_version AS sys_employee_mdm_version, sys_employee.created_at AS sys_employee_created_at, sys_employee.updated_at AS sys_employee_updated_at 
+FROM sys_employee) AS anon_1
+2026-07-29 09:32:18,130 INFO sqlalchemy.engine.Engine [generated in 0.00117s] {}
+2026-07-29 09:32:18,138 INFO sqlalchemy.engine.Engine SELECT count(*) AS count_1 
+FROM (SELECT category_config.id AS category_config_id, category_config.parent_id AS category_config_parent_id, category_config.category_code AS category_config_category_code, category_config.category_name AS category_config_category_name, category_config.level AS category_config_level, category_config.icon AS category_config_icon, category_config.color AS category_config_color, category_config.sort_order AS category_config_sort_order, category_config.coins_reward AS category_config_coins_reward, category_config.doc_type AS category_config_doc_type, category_config.permission AS category_config_permission, category_config.status AS category_config_status, category_config.created_at AS category_config_created_at, category_config.updated_at AS category_config_updated_at 
+FROM category_config 
+WHERE category_config.status = %(status_1)s) AS anon_1
+2026-07-29 09:32:18,140 INFO sqlalchemy.engine.Engine [generated in 0.00138s] {'status_1': 1}
+[种子数据] 初始化完成！
+2026-07-29 09:32:18,143 INFO sqlalchemy.engine.Engine ROLLBACK
+INFO:     127.0.0.1:55349 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55370 - "POST /api/deepdoc-parse/parse_file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55396 - "POST /api/deepdoc/deepdoc_search/parse_file HTTP/1.1" 200 OK

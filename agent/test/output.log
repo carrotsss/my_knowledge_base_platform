@@ -1,0 +1,2969 @@
+data: {"type": "control", "graphId": {"session_id": "__default__"}, "signal": "START", "progress": "0%"}
+
+data: {"type": "workflow_plan", "graphId": {"session_id": "__default__"}, "steps": [{"id": "planner", "label": "分析用户问题", "icon": "🧠"}, {"id": "retriever", "label": "检索知识库", "icon": "🔍"}, {"id": "generator", "label": "生成回答", "icon": "✍️"}, {"id": "aggregator", "label": "整理引用来源", "icon": "📊"}]}
+
+data: {"type": "status_start", "graphId": {"session_id": "__default__"}, "task_id": "planner", "title": "🧠 正在分析用户问题..."}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "{\n"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": " \""}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "analysis"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "\":"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": " \""}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "用户"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "可能"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "想"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "了解"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "公司的"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "基本信息"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "业务"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "范围"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "或"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "相关"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "产品"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "\",\n"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": " \""}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "sub"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "_"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "qu"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "eries"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "\":"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": " [\""}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "公司"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "简介"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "\","}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": " \""}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "主营业务"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "\","}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": " \""}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "产品"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "信息"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "\"]\n"}
+
+data: {"type": "planner_stream", "graphId": {"session_id": "__default__"}, "content": "}"}
+
+data: {"type": "status_delta", "graphId": {"session_id": "__default__"}, "task_id": "planner", "content": "**分析**: 用户可能想了解中拓光盈公司的基本信息、业务范围或相关产品。\n**子查询** (3 个):\n  1. 中拓光盈公司简介\n  2. 中拓光盈主营业务\n  3. 中拓光盈产品信息\n"}
+
+data: {"type": "status_end", "graphId": {"session_id": "__default__"}, "task_id": "planner", "title": "✅ 问题分析完成", "progress": "10%"}
+
+data: {"type": "status_start", "graphId": {"session_id": "__default__"}, "task_id": "retriever", "title": "🔍 正在从知识库中检索相关资料..."}
+
+data: {"type": "search_progress", "graphId": {"session_id": "__default__"}, "source": "vector", "status": "searching", "label": "🔍 向量检索 (Qdrant)"}
+
+data: {"type": "search_progress", "graphId": {"session_id": "__default__"}, "source": "es", "status": "searching", "label": "🔍 ES 全文检索 (Elasticsearch)"}
+
+data: {"type": "search_progress", "graphId": {"session_id": "__default__"}, "source": "graph_rag", "status": "searching", "label": "🔍 知识图谱 (LightRAG)"}
+
+data: {"type": "search_stats", "graphId": {"session_id": "__default__"}, "total": 20, "source_stats": {"vector": 180, "es": 45, "graph_rag": 120}, "final_source_stats": {"es": 2, "graph_rag": 6, "vector": 12}, "elapsed": 58.16}
+
+data: {"type": "status_end", "graphId": {"session_id": "__default__"}, "task_id": "retriever", "title": "✅ 知识库检索完成", "progress": "40%"}
+
+data: {"type": "status_start", "graphId": {"session_id": "__default__"}, "task_id": "generator", "title": "✍️ 正在生成回答..."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "好的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "根据"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "您"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "提供的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "参考资料"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "我将"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "以"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "专业"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "知识"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "库"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "问答"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "助"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "手的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "身份"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "详细"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "全面地"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "为您"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "分析"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "类型"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "识别"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "防范"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "处置"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "措施"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "---\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "###"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "分析"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "报告"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "本"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "报告"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "基于"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "《"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "类型"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "识别"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "防范"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "处置"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "分析"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "》"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "文档"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "及相关"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "资料"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "对"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "面临"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的主要"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "进行"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "系统性"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "梳理"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与分析"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "类型"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "概"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "览"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "面临"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "主要"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "分为"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "三大"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "类"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "具体"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "如下"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "：\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "类型"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "核心"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "特征"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "当前"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "现状"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " :"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "---"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " :"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "---"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " :"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "---"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "商的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "因"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "款项"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "暂"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "扣"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "合同"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "违约"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "产品质量"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "问题"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "等"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "引发的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "法律"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "或"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经济"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "涉及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "起"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "上门"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "讨"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "款"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "（"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "德"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "悦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "），"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "2"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "起"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "我"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "司"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "起诉"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "（"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "山东"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "谦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "泰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "江苏"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "预"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "立"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "）。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "2"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "次级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "/"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "施工"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "方的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "间接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "卷入"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "下游"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "链条"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "（"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "次级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "施工"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "队"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "）"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "矛盾"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "被"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "追加"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "为"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "人或"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "遭遇"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "上门"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "讨"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "薪"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "涉及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "起"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "施工"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "队"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "上门"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "讨"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "要"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "工程"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "款"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "3"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "起"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "被"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "追加"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "3"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "项目"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "公司"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "相关的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "主要"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "涉及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "农户"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "无理"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "反"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "悔"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "虚假"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "承诺"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "地方政府"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "强"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拆"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "等"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "行政行为"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "引发的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "目前在"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "共"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "27"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "起"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "农户"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "为主要"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "由"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "二"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "典型案例"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "详情"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "分析"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "#####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "商的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "德"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "悦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "因"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "德"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "悦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "电站"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "电缆"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "存在"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "质量问题"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "导致"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "火灾"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "安全隐患"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "并"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "因"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "扣"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "款"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "问题"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "引发"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "目前"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "电缆"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "质量问题"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "整改"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "80"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "%，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "剩余"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "20"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "%"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "预计"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "在"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "8"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "月"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "整改"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "完成"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "山东"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "谦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "泰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "谦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "泰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "因"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "资金"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "短缺"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "无法"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "承担"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "故障"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "电站"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "整改"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "费用"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "导致"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "211"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "户"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "故障"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "电站"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "积"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "压"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "（"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "含"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "168"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "户"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "长"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "停"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "），"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "形成"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "保证金"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "敞"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "口"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "203"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "8"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "万元"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "目前"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "我"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "司"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "对"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "谦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "泰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "提起诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "并"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "立案"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "江苏"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "预"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "立"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "在"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "退"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "清算"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "后"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "江苏"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "预"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "立"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "无故"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "反"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "悔"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拒绝"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "支付"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "确认"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "应付"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "未"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "付款"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "项"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "47"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": ","}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "250"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "71"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "元"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "沟通"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "无"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "果"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "后"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "我"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "司"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "向"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "法院"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "提起诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "#####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "2"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "次级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "/"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "施工"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "方的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "间接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "以下"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "为"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "具体"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案例"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "展示了"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "渠道"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "管理"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "穿透"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "力"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "不足"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "导致的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "：["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "8"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "类型"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "基本"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案情"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "当前"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "进度"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " :"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "---"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " :"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "---"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " :"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "---"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " :"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "---"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "间"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "陕西"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "仕"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "丞"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "202"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "5"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "年底"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "次级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "施工"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "队"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "之间"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "未"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "签"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "合同"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "完工"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "后"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "次级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拒不"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "支付"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "工程"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "款"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "施工"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "队"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "公司"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "讨"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "要"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "款项"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "处理"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "完成"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "间"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "山西"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "业"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "二级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "三级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "存在"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "结算"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "争议"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "三级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "将"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "列为"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "共同"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "被告"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "审理"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "配合"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "法院"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "补充"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "材料"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "间"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "山东"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "谦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "泰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "二级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "并"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "网"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "进度"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "不"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "满足"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "要求"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "起诉"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一审"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "判决"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "出"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "责任"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "无关"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "|"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "间"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "河北"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "潮"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "晃"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "二级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "并"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "网"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "进度"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "不"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "满足"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "要求"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "起诉"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一审"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "判决"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "责任"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "上诉"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "请求"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "无关"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " |\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "三"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "产生"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "原因"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "分析"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "#####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的原因"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "动态"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "评估"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "不足"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "部分"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "自身"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "资金"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "实力"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "薄弱"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "抗"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "能力"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "差"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "遭遇"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "市场"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "波动"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "或"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经营"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "不善"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "时"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "履约"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "能力"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "迅速"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "枯"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "竭"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "德"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "悦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "谦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "泰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "履约"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "障碍"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "均"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与其"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "自身"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "资金"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "紧张"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "相关"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "过程"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "监控"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "履约"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "约束"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "不足"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "主要"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "依赖"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事后"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "扣除"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "保证金"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "等"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "被动"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "手段"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "缺少"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "对"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "电站"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "建设"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "质量"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "运维"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "消"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "缺"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "进"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "度的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "动态"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "过程"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "监督"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "和"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "早期"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "预警"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "结算"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "争议"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "防范"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "薄弱"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "前期"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "退"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "时"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "款项"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "清算"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "保证金"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "抵扣"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "等"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "环节"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "缺少"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "刚性"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "对"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "账"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "确认"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "为"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "恶意"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "违约"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "留下"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "空间"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "契约"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "精神"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "缺失"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "部分"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "在"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "自身"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "违约"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "后"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "采取"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "投诉"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "至"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "国资委"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "上门"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "施"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "压"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "否认"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "确认"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "债务"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "等方式"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "对抗"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "履约"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "#####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "2"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "次级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "/"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "施工"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "方"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "间接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的原因"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "渠道"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "管理"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "穿透"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "力"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "不足"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "公司"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "对"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "向下"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "游"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "转"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "包"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "分包"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "行为"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "缺乏"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "有效"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "管控"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "导致"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "业务"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "链条"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中出现"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "无"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "合同"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "约束"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的合作"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "关系"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "权利义务"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "不"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "清晰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "等问题"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "8"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "四"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "造成"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的影响"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经济损失"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "山东"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "谦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "泰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "运维"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "长"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "停"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "保证金"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "敞"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "口"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "达"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "203"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "8"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "万元"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "江苏"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "预"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "立案"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "面临"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "4"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "7"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "万元"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "资金"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "回收"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "电站"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "资产"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "安全"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "质量问题"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "德"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "悦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "线"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "缆"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "质量问题"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "实际"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "引"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "发电"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "站"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "火灾"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "谦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "泰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "211"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "户"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "故障"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "电站"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "造成"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "发电"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "收入"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "流失"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "并"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "可能"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "引发"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "农户"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "索赔"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "关系"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "恶化"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "品牌"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "声誉"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "受损"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "德"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "悦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "将"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "扣"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "款"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "投诉"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "至"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "国资委"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "引发"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "上级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "关注"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "对公司"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "品牌"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "形象"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "监管"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "评价"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "造成"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "负面影响"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "成本"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "人力"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "消耗"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "多"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "并行"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "进入"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "程序"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "需"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "投入"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "法"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "务"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "资源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "时间"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "牵"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "制"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "团队"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "精力"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "五"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "应对"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "措施"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "#####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "止损"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事后"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "处置"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "法律"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "途径"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "对于"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "发生的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "如"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "山东"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "谦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "泰"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "江苏"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "预"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "立"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "等"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案件"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "通过"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "提起诉讼"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的方式"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "维护"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "自身"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "权益"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "问题"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "整改"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "针对"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "德"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "悦"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "电缆"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "质量问题"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "已"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "着手"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "进行"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "整改"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "并"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "设"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "定了"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "明确的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "完成"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "时间"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "表"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "#####"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "2"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " "}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事前"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "防范"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "与"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "系统性"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "改进"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "升级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "管理制度"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "全面"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "升级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "管理制度"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "实施"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "穿透"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "式"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "管控"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "出台"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "《"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "管理办法"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "5"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "."}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "0"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "》，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "将"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "一级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "二级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "统一"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纳入"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "管理"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "考核"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "体系"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "从"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "合作"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "准入"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "过程"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "履约"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "到"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "退出"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "清算"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "实行"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "全"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "链条"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "穿透"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "式"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "管理"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "8"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": " **"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "优化"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "合作"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "模式"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "："}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "明确规定"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "合作"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "链条"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "不得超过"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "两级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "禁止"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "出现"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "三级"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "以下"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "经销商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "大力"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "推行"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "营"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "或"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "类"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "营"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "合作"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "模式"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "压缩"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "转"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "包"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "空间"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "，"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "从"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "结构"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "上"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "减少"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "纠纷"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "传导"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "链条"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。["}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "8"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "]\n\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "---\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "参考资料"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "说明"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "**"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "：\n"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "本次"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "回答"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "主要"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "依据"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "1"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "和"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "8"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "提供的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "详细"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "案例"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "、"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "原因"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "分析和"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "解决"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "措施"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "其他"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "提供了"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "光"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "盈"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的公司"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "背景"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "信息"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "（"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "2"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "7"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "），"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "以及"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "浙"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "商"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "中"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "拓"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "集团"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "的其他"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "规章制度"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "（"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "来源"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "11"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "-"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "20"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "），"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "但"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "未"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "包含"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "关于"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "风险"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "事件的"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "直接"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "信息"}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "。"}
+
+data: {"type": "status_delta", "graphId": {"session_id": "__default__"}, "task_id": "generator", "content": "回答生成完成，长度: 2429 字符"}
+
+data: {"type": "context_prompt", "graphId": {"session_id": "__default__"}, "content": "[来源1] (es) 文档: 07 中拓光盈风险事件类型及风险识别、防范、处置分析 | file_id:  (相关度=0.8936)\n这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。\n风险事件类型分析、识别、处置及防范\n中拓光盈\n2026年5月\n目录\nCONTENTS\n这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。\n01\n风险事件情况汇报\n02\n事前如何做好风险识别防范\n03\n事中如何做好止损动作\n04\n事后如何做好风险处置\n风险事件分类情况概览\n01 与一级经销商的直接纠纷、诉讼\n核心特征：因款项暂扣、合同违约、产品质量问题等引发的直接法律或经济纠纷。\n当前现状：涉及1起经销商上门讨款事件(德悦)，2起我司起诉经销商案(山东谦泰、江苏预立)。\n<table><thead><tr><th></th><th>销售额</th></tr></thead><tbody><tr><td>与一级经销商的直接纠纷、诉讼</td><td>2</td></tr><tr><td>与次级经销商、实际施工方的间接纠纷、诉讼</td><td>4</td></tr><tr><td>项目公司相关的纠纷、诉讼</td><td>27</td></tr></tbody></table>\n02 与次级经销商/施工方的间接纠纷、诉讼\n核心特征：卷入一级经销商下游链条（次级经销商、施工队）矛盾，被追加为诉讼人或遭遇上门讨薪。\n当前现状：涉及1起施工队上门讨要工程款事件，3起被追加诉讼案。\n03 项目公司相关的纠纷、诉讼\n核心特征：主要涉及农户无理反悔、虚假承诺诉讼，及地方政府强拆等行政行为引发的诉讼。\n当前现状：目前在诉案件共27起，农户诉讼为主要案由。\n与一级经销商的直接纠纷、诉讼\n德悦\n事件：德悦电站电缆质量问题，存在火灾安全隐患，且因扣款问题引发纠纷。针对电缆质量问题，目前已整改80%，剩下20%预计8月整改完成。\n山东谦泰\n事件：谦泰因资金短缺的问题，无法承担故障电站的整改费用，长停问题一直未得到有效解决，致211户故障电站积压（含168户长停），形成保证金敞口2038.1万元，目前我司已起诉立案。\n江苏预立\n事件：退商清算后无故反悔，拒绝双方对账及向我司支付双方已确认的应付未付款项47,250.71元；沟通无果，我司向法院提起诉讼，目前我司起诉中。\n与一级经销商的直接纠纷、诉讼\n产生原因\n经销商动态评估不足\n部分一级经销商自身资金实力薄弱、抗风险能力差，遭遇市场波动或经营不善时，履约能力迅速枯竭。德悦、谦泰的履约障碍均与其自身资金紧张直接相关。\n过程监控、履约约束不足\n主要依赖事后扣除保证金等被动手段，缺少对电站建设质量、运维消缺进度的动态过程监督和早期预警。德悦电缆质量问题未能及早发现，谦泰长停电站长期积压而未触发更强制约措施。\n结算争议防范薄弱\n前期经销商退商时，款项清算、保证金抵扣等环节缺少刚性对账确认。江苏预立作为第一批退商的合作经销商，双方未通过退商备忘录盖章确认相关结算款项，给恶意违约留下空间。\n契约精神缺失\n部分经销商在自身违约后，非但拒绝承担合同责任，反而采取投诉至国资委、上门施压、否认已确认债务等方式对抗履约，反映出合作方诚信惩戒机制仍有待加强。\n造成影响\n直接经济损失\n山东谦泰案运维长停保证金敞口达2038.1万元，江苏预立案面临4.7万元资金回收风险。\n电站资产安全与质量问题\n德悦线缆质量问题已实际引发电站火灾，谦泰211户故障电站，直接造成发电收入流失，并可能引发农户索赔及关系恶化。\n品牌声誉受损\n德悦将扣款纠纷投诉至国资委，引发上级关注，对公司品牌形象及监管评价造成负面影响。\n诉讼成本与人力消耗\n多案并行进入诉讼程序，需投入法务资源与时间，牵制团队精力。\n相关图片:\n  - [图片: f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png] 这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。\n    嵌入URL: /api/flow-agent/image?doc_name=07%20%E4%B8%AD%E6%8B%93%E5%85%89%E7%9B%88%E9%A3%8E%E9%99%A9%E4%BA%8B%E4%BB%B6%E7%B1%BB%E5%9E%8B%E5%8F%8A%E9%A3%8E%E9%99%A9%E8%AF%86%E5%88%AB%E3%80%81%E9%98%B2%E8%8C%83%E3%80%81%E5%A4%84%E7%BD%AE%E5%88%86%E6%9E%90&image_name=f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png\n  - [图片: f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png] 这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。\n    嵌入URL: /api/flow-agent/image?doc_name=07%20%E4%B8%AD%E6%8B%93%E5%85%89%E7%9B%88%E9%A3%8E%E9%99%A9%E4%BA%8B%E4%BB%B6%E7%B1%BB%E5%9E%8B%E5%8F%8A%E9%A3%8E%E9%99%A9%E8%AF%86%E5%88%AB%E3%80%81%E9%98%B2%E8%8C%83%E3%80%81%E5%A4%84%E7%BD%AE%E5%88%86%E6%9E%90&image_name=f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png\n\n[来源2] (graph_rag) 文档: [实体] 中拓光盈 | file_id:  (相关度=0.7916)\n实体: 中拓光盈 - 中拓光盈是公司下属事业部，由总经理杨峻峰汇报其风险事件分析。<SEP>中拓光盈是一家涉及电站项目运营的企业，面临多起与经销商及项目相关的法律纠纷和风险事件。<SEP>中拓光盈是5月份安全检查的被检单位之一。<SEP>文件中提及的组织，其风险事件类型被专门分析。<SEP>中拓光盈是一家公司，定期进行经营分析汇报。\n\n[来源3] (graph_rag) 文档: [实体] 中拓光盈-2023 | file_id:  (相关度=0.7777)\n实体: 中拓光盈-2023 - 中拓光盈-2023是浙商中拓集团股份有限公司的参股公司之一。\n\n[来源4] (graph_rag) 文档: [实体] 浙商中拓光盈(杭州)新能源科技有限公司 | file_id:  (相关度=0.7770)\n实体: 浙商中拓光盈(杭州)新能源科技有限公司 - 浙商中拓光盈(杭州)新能源科技有限公司是浙商中拓集团股份有限公司的参股公司之一。<SEP>浙商中拓光盈(杭州)新能源科技有限公司是一家注册于浙江省杭州市的控股企业，注册资本为20000万元，成立于2023年12月6日，经营状态正常，2023年利润总额为-3万元，未进行利润分配。>\n\n[来源5] (graph_rag) 文档: [关系] 浙商中拓光盈(杭州)新能源科技有限公司 -> 浙商中拓集团股份有限公司 | file_id:  (相关度=0.7532)\n关系: 浙商中拓光盈(杭州)新能源科技有限公司 -> 浙商中拓集团股份有限公司 - 浙商中拓光盈(杭州)新能源科技有限公司是浙商中拓集团股份有限公司的参股公司。\n\n[来源6] (graph_rag) 文档: [实体] 中拓光盈系统 | file_id:  (相关度=0.7513)\n实体: 中拓光盈系统 - 中拓光盈系统是用于管理签收、库龄查询、库存出库等业务流程的信息系统。<SEP>中拓光盈系统是用于经销商签收、库存管理和序列号校验的信息系统，发货后3日未签收则自动计算库龄。\n\n[来源7] (graph_rag) 文档: [实体] 浙江省杭州市萧山区北干街道拓中大厦1幢2311室 | file_id:  (相关度=0.7509)\n实体: 浙江省杭州市萧山区北干街道拓中大厦1幢2311室 - 该地址为浙商中拓光盈(杭州)新能源科技有限公司的注册地。>\n\n[来源8] (vector) 文档: 07 中拓光盈风险事件类型及风险识别、防范、处置分析.pptx | file_id:  (相关度=0.5454)\n与次级经销商、实际施工方的间接纠纷、诉讼\n类型: 经销商间纠纷; 一级经销商: 陕西仕丞; 基本案情: 2025年底，次级经销商与施工队之间未签合同，完工后次级经销商拒不支付工程款，施工队来公司讨要款项; 当前进度: 已处理完成\n类型: 经销商间诉讼; 一级经销商: 山西中业; 基本案情: 二级经销商与三级经销商存在结算争议，三级经销商将中拓光盈列为共同被告; 当前进度: 审理中，配合法院补充材料\n类型: ; 一级经销商: 山东谦泰; 基本案情: 二级经销商并网进度不满足一级商要求，一级商起诉; 当前进度: 一审判决已出，案件责任与光盈无关\n类型: ; 一级经销商: 河北潮晃; 基本案情: 二级经销并网进度不满足一级商要求，一级商起诉; 当前进度: 一审判决责任及上诉请求与光盈无关\n与次级经销商、实际施工方的间接纠纷、诉讼产生原因解决措施渠道管理穿透力不足\n公司对一级经销商向下游转包、分包行为缺乏有效管控，二级、三级合作方引入无需审核或备案，导致业务链条中出现无合同约束的合作关系、权利义务不清晰等问题。\n全面升级经销商管理制度，实施穿透式管控\n出台《经销商管理办法5.0》，将一级、二级经销商统一纳入管理考核体系，从合作准入、过程履约到退出清算实行全链条穿透式管理。明确规定合作链条不得超过两级，禁止出现三级及以下经销商，大力推行直营或类直营合作模式，压缩转包空间，从结构上减少纠纷传导链条。\n\n[来源9] (vector) 文档: 07 中拓光盈风险事件类型及风险识别、防范、处置分析.pptx | file_id:  (相关度=0.5018)\n风险事件类型分析、识别、处置及防范中拓光盈\n2026年5月\n01\n风险事件情况汇报目录CONTENTS\n02\n事前如何做好风险识别防范\n03\n事中如何做好止损动作\n04\n事后如何做好风险处置风险事件分类情况概览\n01 与一级经销商的直接纠纷、诉讼\n核心特征：因款项暂扣、合同违约、产品质量问题等引发的直接法律或经济纠纷。\n当前现状：涉及1起经销商上门讨款事件(德悦)，2起我司起诉经销商案(山东谦泰、江苏预立)。\n02 与次级经销商/施工方的间接纠纷、诉讼\n核心特征：卷入一级经销商下游链条（次级经销商、施工队）矛盾，被追加为诉讼人或遭遇上门讨薪。\n当前现状：涉及1起施工队上门讨要工程款事件，3起被追加诉讼案。\n03 项目公司相关的纠纷、诉讼\n核心特征：主要涉及农户无理反悔、虚假承诺诉讼，及地方政府强拆等行政行为引发的诉讼。\n当前现状：目前在诉案件共27起，农户诉讼为主要案由。\n与一级经销商的直接纠纷、诉讼德悦\n事件：德悦电站电缆质量问题，存在火灾安全隐患，且因扣款问题引发纠纷。针对电缆质量问题，目前已整改80%，剩下20%预计8月整改完成。\n\n[来源10] (es) 文档: 智能科技开票信息 | file_id:  (相关度=0.1815)\n中拓智能科技开票信息\n名称：浙商中拓集团智能科技（浙江）有限公司\n统一社会信用代码：91330109MAEKXBKB86\n地址：浙江省杭州市萧山区盈丰街道双澜世环创新中心2幢105-34室\n电话：0571-87852866\n银行账号：571923310510001\n开户银行：招商银行股份有限公司杭州钱塘支行\n\n[来源11] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.1267)\nfile_name：浙商中拓集团股份有限公司企业文化理念体系（2019年修订版）.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司企业文化理念体系（2019年修订版）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司2019年企业文化建设实施方案.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司2019年企业文化建设实施方案.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司基层团组织共青团工作考核办法.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司基层团组织共青团工作考核办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司劳务派遣制党员教育管理办法.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司劳务派遣制党员教育管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司员工租房补贴管理办法（2025年修订版）.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司员工租房补贴管理办法（2025年修订版）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司工会主席联系服务职工群众制度.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司工会主席联系服务职工群众制度.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源12] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0947)\nfile_name：浙商中拓集团股份有限公司关企沟通联系和合作管理办法.pdf; file_path：/规章制度/物流管理类/浙商中拓集团股份有限公司关企沟通联系和合作管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司投资管理办法.pdf; file_path：/规章制度/投资管理类/浙商中拓集团股份有限公司投资管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司团队持股管理办法.pdf; file_path：/规章制度/投资管理类/浙商中拓集团股份有限公司团队持股管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司投资审查委员会工作细则.pdf; file_path：/规章制度/投资管理类/浙商中拓集团股份有限公司投资审查委员会工作细则.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司内幕信息知情人登记备案制度.pdf; file_path：/规章制度/信息披露类/浙商中拓集团股份有限公司内幕信息知情人登记备案制度.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司突发事件应对管理暂行办法.pdf; file_path：/规章制度/信息披露类/浙商中拓集团股份有限公司突发事件应对管理暂行办法.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源13] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0946)\nfile_name：浙商中拓集团股份有限公司人力资源管理与工会劳动法律监督沟通协商机制实施办法.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司人力资源管理与工会劳动法律监督沟通协商机制实施办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司贯彻落实集团“党建强基双融强企”工程的实施方案.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司贯彻落实集团“党建强基双融强企”工程的实施方案.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司意识形态工作责任制实施细则（2021年修订版）.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司意识形态工作责任制实施细则（2021年修订版）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：中共浙商中拓集团股份有限公司委员会关于加强基层单位党建责任落实的实施细则.pdf; file_path：/规章制度/党建群团类/中共浙商中拓集团股份有限公司委员会关于加强基层单位党建责任落实的实施细则.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司意识形态工作责任制实施细则（2024年修订版）.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司意识形态工作责任制实施细则（2024年修订版）.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源14] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0920)\nfile_name：附件1.评级管理.pdf; file_path：/规章制度/经营管理类/浙商中拓集团股份有限公司期货和衍生品风控管理实施细则（修订）/附件1.评级管理.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：附件2.交易策略分级授权审批.pdf; file_path：/规章制度/经营管理类/浙商中拓集团股份有限公司期货和衍生品风控管理实施细则（修订）/附件2.交易策略分级授权审批.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）.pdf; file_path：/规章制度/经营管理类/关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）/关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：附件1：“四新”业务准入评审与评价表.xlsx; file_path：/规章制度/经营管理类/关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）/附件1：“四新”业务准入评审与评价表.xlsx; upload_type：规则制度 ——规则制度文件\nfile_name：附件2：“四新”业务支持评价表.xlsx; file_path：/规章制度/经营管理类/关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）/附件2：“四新”业务支持评价表.xlsx; upload_type：规则制度 ——规则制度文件\n\n[来源15] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0909)\nfile_name：浙商中拓集团股份有限公司师课管理办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司师课管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司子（分）公司经理层任期制和契约化管理经营业绩考核办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司子（分）公司经理层任期制和契约化管理经营业绩考核办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司经理层经营业绩考核办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司经理层经营业绩考核办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司大宗板块平台公司考核管理办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司大宗板块平台公司考核管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司外派人员管理办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司外派人员管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司员工绩效考核管理办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司员工绩效考核管理办法.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源16] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0899)\nfile_name：浙商中拓集团股份有限公司公文处理工作细则（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司公文处理工作细则（修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司档案管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司档案管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司呈批件管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司呈批件管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司业务接待管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司业务接待管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司员工形象管理规范.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司员工形象管理规范.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司信访管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司信访管理办法.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源17] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0875)\nfile_name：浙商中拓集团股份有限公司公务用车管理办法（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司公务用车管理办法（修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司新闻宣传工作实施办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司新闻宣传工作实施办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司突发性不稳定、群体性及信访维稳事件应急预案.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司突发性不稳定、群体性及信访维稳事件应急预案.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：关于成立公司法治建设（普法）工作领导小组的通知.pdf; file_path：/规章制度/风控法务类/关于成立公司法治建设（普法）工作领导小组的通知.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司法律事务管理办法.pdf; file_path：/规章制度/风控法务类/浙商中拓集团股份有限公司法律事务管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司担保物管理实施细则.pdf; file_path：/规章制度/风控法务类/浙商中拓集团股份有限公司担保物管理实施细则/浙商中拓集团股份有限公司担保物管理实施细则.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源18] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0752)\nfile_name：【战略研究】技术赋能·逆周期并购：紫金矿业穿越周期价值增长解码.pdf; file_path：/研究资料/战略及对标/【战略研究】技术赋能·逆周期并购：紫金矿业穿越周期价值增长解码.pdf; upload_type：研究资料 ——规则制度文件\nfile_name：【企业研究】洛阳钼业：“矿山+贸易”布局全球，铜钴资源强化增长引擎_余健_20260409.pdf; file_path：/研究资料/战略及对标/【企业研究】洛阳钼业：“矿山+贸易”布局全球，铜钴资源强化增长引擎_余健_20260409.pdf; upload_type：研究资料 ——规则制度文件\nfile_name：【战略研究】大宗商品供应链行业头部企业对标分析_贾付志成_20260612.pdf; file_path：/研究资料/战略及对标/【战略研究】大宗商品供应链行业头部企业对标分析_贾付志成_20260612.pdf; upload_type：研究资料 ——规则制度文件\nfile_name：【中拓研究院】产业政策周报第10期（12.29-01.11）.pdf; file_path：/研究资料/宏观及产业政策/【中拓研究院】产业政策周报第10期（12.29-01.11）.pdf; upload_type：研究资料 ——规则制度文件\nfile_name：【中拓研究院】产业政策周报第13期（01.26-02.01）.pdf; file_path：/研究资料/宏观及产业政策/【中拓研究院】产业政策周报第13期（01.26-02.01）.pdf; upload_type：研究资料 ——规则制度文件\n\n[来源19] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0732)\nfile_name：浙商中拓集团股份有限公司经营管理月度例会制度（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司经营管理月度例会制度（修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司办公会议事规则.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司办公会议事规则.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司保密工作管理办法（试行）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司保密工作管理办法（试行）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司印章证照管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司印章证照管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司出国（境）管理办法（2020年修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司出国（境）管理办法（2020年修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司网站管理办法（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司网站管理办法（修订）.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源20] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0728)\nfile_name：2025-08-22：浙商中拓：《董事会议事规则》（2025年8月）.pdf; file_path：/规章制度/法人治理类/2025-08-22：浙商中拓：《董事会议事规则》（2025年8月）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：2025-08-22：浙商中拓：《股东会议事规则》(2025年8月).pdf; file_path：/规章制度/法人治理类/2025-08-22：浙商中拓：《股东会议事规则》(2025年8月).pdf; upload_type：规则制度 ——规则制度文件\nfile_name：关于印发《浙商中拓集团股份有限公司PTTopPowerResourcesIndonesia员工管理办法》的通知（中拓股人22号）.pdf; file_path：/规章制度/人力资源类/关于印发《浙商中拓集团股份有限公司PTTopPowerResourcesIndonesia员工管理办法》的通知（中拓股人22号）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司安全生产管理办法（2024版）.pdf; file_path：/规章制度/安全管理类/浙商中拓集团股份有限公司安全生产管理办法（2024版）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：附件：整改通知函.xlsx; file_path：/规章制度/风控法务类/浙商中拓集团股份有限公司经营风险检查管理办法（试行）/附件：整改通知函.xlsx; upload_type：规则制度 ——规则制度文件\n", "context_length": 13198}
+
+data: {"type": "answer", "graphId": {"session_id": "__default__"}, "content": "\n\n---\n\n## 📋 检索上下文（参考资料）\n\n[来源1] (es) 文档: 07 中拓光盈风险事件类型及风险识别、防范、处置分析 | file_id:  (相关度=0.8936)\n这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。\n风险事件类型分析、识别、处置及防范\n中拓光盈\n2026年5月\n目录\nCONTENTS\n这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。\n01\n风险事件情况汇报\n02\n事前如何做好风险识别防范\n03\n事中如何做好止损动作\n04\n事后如何做好风险处置\n风险事件分类情况概览\n01 与一级经销商的直接纠纷、诉讼\n核心特征：因款项暂扣、合同违约、产品质量问题等引发的直接法律或经济纠纷。\n当前现状：涉及1起经销商上门讨款事件(德悦)，2起我司起诉经销商案(山东谦泰、江苏预立)。\n<table><thead><tr><th></th><th>销售额</th></tr></thead><tbody><tr><td>与一级经销商的直接纠纷、诉讼</td><td>2</td></tr><tr><td>与次级经销商、实际施工方的间接纠纷、诉讼</td><td>4</td></tr><tr><td>项目公司相关的纠纷、诉讼</td><td>27</td></tr></tbody></table>\n02 与次级经销商/施工方的间接纠纷、诉讼\n核心特征：卷入一级经销商下游链条（次级经销商、施工队）矛盾，被追加为诉讼人或遭遇上门讨薪。\n当前现状：涉及1起施工队上门讨要工程款事件，3起被追加诉讼案。\n03 项目公司相关的纠纷、诉讼\n核心特征：主要涉及农户无理反悔、虚假承诺诉讼，及地方政府强拆等行政行为引发的诉讼。\n当前现状：目前在诉案件共27起，农户诉讼为主要案由。\n与一级经销商的直接纠纷、诉讼\n德悦\n事件：德悦电站电缆质量问题，存在火灾安全隐患，且因扣款问题引发纠纷。针对电缆质量问题，目前已整改80%，剩下20%预计8月整改完成。\n山东谦泰\n事件：谦泰因资金短缺的问题，无法承担故障电站的整改费用，长停问题一直未得到有效解决，致211户故障电站积压（含168户长停），形成保证金敞口2038.1万元，目前我司已起诉立案。\n江苏预立\n事件：退商清算后无故反悔，拒绝双方对账及向我司支付双方已确认的应付未付款项47,250.71元；沟通无果，我司向法院提起诉讼，目前我司起诉中。\n与一级经销商的直接纠纷、诉讼\n产生原因\n经销商动态评估不足\n部分一级经销商自身资金实力薄弱、抗风险能力差，遭遇市场波动或经营不善时，履约能力迅速枯竭。德悦、谦泰的履约障碍均与其自身资金紧张直接相关。\n过程监控、履约约束不足\n主要依赖事后扣除保证金等被动手段，缺少对电站建设质量、运维消缺进度的动态过程监督和早期预警。德悦电缆质量问题未能及早发现，谦泰长停电站长期积压而未触发更强制约措施。\n结算争议防范薄弱\n前期经销商退商时，款项清算、保证金抵扣等环节缺少刚性对账确认。江苏预立作为第一批退商的合作经销商，双方未通过退商备忘录盖章确认相关结算款项，给恶意违约留下空间。\n契约精神缺失\n部分经销商在自身违约后，非但拒绝承担合同责任，反而采取投诉至国资委、上门施压、否认已确认债务等方式对抗履约，反映出合作方诚信惩戒机制仍有待加强。\n造成影响\n直接经济损失\n山东谦泰案运维长停保证金敞口达2038.1万元，江苏预立案面临4.7万元资金回收风险。\n电站资产安全与质量问题\n德悦线缆质量问题已实际引发电站火灾，谦泰211户故障电站，直接造成发电收入流失，并可能引发农户索赔及关系恶化。\n品牌声誉受损\n德悦将扣款纠纷投诉至国资委，引发上级关注，对公司品牌形象及监管评价造成负面影响。\n诉讼成本与人力消耗\n多案并行进入诉讼程序，需投入法务资源与时间，牵制团队精力。\n相关图片:\n  - [图片: f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png] 这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。\n    嵌入URL: /api/flow-agent/image?doc_name=07%20%E4%B8%AD%E6%8B%93%E5%85%89%E7%9B%88%E9%A3%8E%E9%99%A9%E4%BA%8B%E4%BB%B6%E7%B1%BB%E5%9E%8B%E5%8F%8A%E9%A3%8E%E9%99%A9%E8%AF%86%E5%88%AB%E3%80%81%E9%98%B2%E8%8C%83%E3%80%81%E5%A4%84%E7%BD%AE%E5%88%86%E6%9E%90&image_name=f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png\n  - [图片: f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png] 这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。\n    嵌入URL: /api/flow-agent/image?doc_name=07%20%E4%B8%AD%E6%8B%93%E5%85%89%E7%9B%88%E9%A3%8E%E9%99%A9%E4%BA%8B%E4%BB%B6%E7%B1%BB%E5%9E%8B%E5%8F%8A%E9%A3%8E%E9%99%A9%E8%AF%86%E5%88%AB%E3%80%81%E9%98%B2%E8%8C%83%E3%80%81%E5%A4%84%E7%BD%AE%E5%88%86%E6%9E%90&image_name=f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png\n\n[来源2] (graph_rag) 文档: [实体] 中拓光盈 | file_id:  (相关度=0.7916)\n实体: 中拓光盈 - 中拓光盈是公司下属事业部，由总经理杨峻峰汇报其风险事件分析。<SEP>中拓光盈是一家涉及电站项目运营的企业，面临多起与经销商及项目相关的法律纠纷和风险事件。<SEP>中拓光盈是5月份安全检查的被检单位之一。<SEP>文件中提及的组织，其风险事件类型被专门分析。<SEP>中拓光盈是一家公司，定期进行经营分析汇报。\n\n[来源3] (graph_rag) 文档: [实体] 中拓光盈-2023 | file_id:  (相关度=0.7777)\n实体: 中拓光盈-2023 - 中拓光盈-2023是浙商中拓集团股份有限公司的参股公司之一。\n\n[来源4] (graph_rag) 文档: [实体] 浙商中拓光盈(杭州)新能源科技有限公司 | file_id:  (相关度=0.7770)\n实体: 浙商中拓光盈(杭州)新能源科技有限公司 - 浙商中拓光盈(杭州)新能源科技有限公司是浙商中拓集团股份有限公司的参股公司之一。<SEP>浙商中拓光盈(杭州)新能源科技有限公司是一家注册于浙江省杭州市的控股企业，注册资本为20000万元，成立于2023年12月6日，经营状态正常，2023年利润总额为-3万元，未进行利润分配。>\n\n[来源5] (graph_rag) 文档: [关系] 浙商中拓光盈(杭州)新能源科技有限公司 -> 浙商中拓集团股份有限公司 | file_id:  (相关度=0.7532)\n关系: 浙商中拓光盈(杭州)新能源科技有限公司 -> 浙商中拓集团股份有限公司 - 浙商中拓光盈(杭州)新能源科技有限公司是浙商中拓集团股份有限公司的参股公司。\n\n[来源6] (graph_rag) 文档: [实体] 中拓光盈系统 | file_id:  (相关度=0.7513)\n实体: 中拓光盈系统 - 中拓光盈系统是用于管理签收、库龄查询、库存出库等业务流程的信息系统。<SEP>中拓光盈系统是用于经销商签收、库存管理和序列号校验的信息系统，发货后3日未签收则自动计算库龄。\n\n[来源7] (graph_rag) 文档: [实体] 浙江省杭州市萧山区北干街道拓中大厦1幢2311室 | file_id:  (相关度=0.7509)\n实体: 浙江省杭州市萧山区北干街道拓中大厦1幢2311室 - 该地址为浙商中拓光盈(杭州)新能源科技有限公司的注册地。>\n\n[来源8] (vector) 文档: 07 中拓光盈风险事件类型及风险识别、防范、处置分析.pptx | file_id:  (相关度=0.5454)\n与次级经销商、实际施工方的间接纠纷、诉讼\n类型: 经销商间纠纷; 一级经销商: 陕西仕丞; 基本案情: 2025年底，次级经销商与施工队之间未签合同，完工后次级经销商拒不支付工程款，施工队来公司讨要款项; 当前进度: 已处理完成\n类型: 经销商间诉讼; 一级经销商: 山西中业; 基本案情: 二级经销商与三级经销商存在结算争议，三级经销商将中拓光盈列为共同被告; 当前进度: 审理中，配合法院补充材料\n类型: ; 一级经销商: 山东谦泰; 基本案情: 二级经销商并网进度不满足一级商要求，一级商起诉; 当前进度: 一审判决已出，案件责任与光盈无关\n类型: ; 一级经销商: 河北潮晃; 基本案情: 二级经销并网进度不满足一级商要求，一级商起诉; 当前进度: 一审判决责任及上诉请求与光盈无关\n与次级经销商、实际施工方的间接纠纷、诉讼产生原因解决措施渠道管理穿透力不足\n公司对一级经销商向下游转包、分包行为缺乏有效管控，二级、三级合作方引入无需审核或备案，导致业务链条中出现无合同约束的合作关系、权利义务不清晰等问题。\n全面升级经销商管理制度，实施穿透式管控\n出台《经销商管理办法5.0》，将一级、二级经销商统一纳入管理考核体系，从合作准入、过程履约到退出清算实行全链条穿透式管理。明确规定合作链条不得超过两级，禁止出现三级及以下经销商，大力推行直营或类直营合作模式，压缩转包空间，从结构上减少纠纷传导链条。\n\n[来源9] (vector) 文档: 07 中拓光盈风险事件类型及风险识别、防范、处置分析.pptx | file_id:  (相关度=0.5018)\n风险事件类型分析、识别、处置及防范中拓光盈\n2026年5月\n01\n风险事件情况汇报目录CONTENTS\n02\n事前如何做好风险识别防范\n03\n事中如何做好止损动作\n04\n事后如何做好风险处置风险事件分类情况概览\n01 与一级经销商的直接纠纷、诉讼\n核心特征：因款项暂扣、合同违约、产品质量问题等引发的直接法律或经济纠纷。\n当前现状：涉及1起经销商上门讨款事件(德悦)，2起我司起诉经销商案(山东谦泰、江苏预立)。\n02 与次级经销商/施工方的间接纠纷、诉讼\n核心特征：卷入一级经销商下游链条（次级经销商、施工队）矛盾，被追加为诉讼人或遭遇上门讨薪。\n当前现状：涉及1起施工队上门讨要工程款事件，3起被追加诉讼案。\n03 项目公司相关的纠纷、诉讼\n核心特征：主要涉及农户无理反悔、虚假承诺诉讼，及地方政府强拆等行政行为引发的诉讼。\n当前现状：目前在诉案件共27起，农户诉讼为主要案由。\n与一级经销商的直接纠纷、诉讼德悦\n事件：德悦电站电缆质量问题，存在火灾安全隐患，且因扣款问题引发纠纷。针对电缆质量问题，目前已整改80%，剩下20%预计8月整改完成。\n\n[来源10] (es) 文档: 智能科技开票信息 | file_id:  (相关度=0.1815)\n中拓智能科技开票信息\n名称：浙商中拓集团智能科技（浙江）有限公司\n统一社会信用代码：91330109MAEKXBKB86\n地址：浙江省杭州市萧山区盈丰街道双澜世环创新中心2幢105-34室\n电话：0571-87852866\n银行账号：571923310510001\n开户银行：招商银行股份有限公司杭州钱塘支行\n\n[来源11] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.1267)\nfile_name：浙商中拓集团股份有限公司企业文化理念体系（2019年修订版）.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司企业文化理念体系（2019年修订版）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司2019年企业文化建设实施方案.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司2019年企业文化建设实施方案.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司基层团组织共青团工作考核办法.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司基层团组织共青团工作考核办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司劳务派遣制党员教育管理办法.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司劳务派遣制党员教育管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司员工租房补贴管理办法（2025年修订版）.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司员工租房补贴管理办法（2025年修订版）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司工会主席联系服务职工群众制度.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司工会主席联系服务职工群众制度.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源12] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0947)\nfile_name：浙商中拓集团股份有限公司关企沟通联系和合作管理办法.pdf; file_path：/规章制度/物流管理类/浙商中拓集团股份有限公司关企沟通联系和合作管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司投资管理办法.pdf; file_path：/规章制度/投资管理类/浙商中拓集团股份有限公司投资管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司团队持股管理办法.pdf; file_path：/规章制度/投资管理类/浙商中拓集团股份有限公司团队持股管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司投资审查委员会工作细则.pdf; file_path：/规章制度/投资管理类/浙商中拓集团股份有限公司投资审查委员会工作细则.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司内幕信息知情人登记备案制度.pdf; file_path：/规章制度/信息披露类/浙商中拓集团股份有限公司内幕信息知情人登记备案制度.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司突发事件应对管理暂行办法.pdf; file_path：/规章制度/信息披露类/浙商中拓集团股份有限公司突发事件应对管理暂行办法.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源13] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0946)\nfile_name：浙商中拓集团股份有限公司人力资源管理与工会劳动法律监督沟通协商机制实施办法.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司人力资源管理与工会劳动法律监督沟通协商机制实施办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司贯彻落实集团“党建强基双融强企”工程的实施方案.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司贯彻落实集团“党建强基双融强企”工程的实施方案.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司意识形态工作责任制实施细则（2021年修订版）.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司意识形态工作责任制实施细则（2021年修订版）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：中共浙商中拓集团股份有限公司委员会关于加强基层单位党建责任落实的实施细则.pdf; file_path：/规章制度/党建群团类/中共浙商中拓集团股份有限公司委员会关于加强基层单位党建责任落实的实施细则.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司意识形态工作责任制实施细则（2024年修订版）.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司意识形态工作责任制实施细则（2024年修订版）.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源14] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0920)\nfile_name：附件1.评级管理.pdf; file_path：/规章制度/经营管理类/浙商中拓集团股份有限公司期货和衍生品风控管理实施细则（修订）/附件1.评级管理.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：附件2.交易策略分级授权审批.pdf; file_path：/规章制度/经营管理类/浙商中拓集团股份有限公司期货和衍生品风控管理实施细则（修订）/附件2.交易策略分级授权审批.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）.pdf; file_path：/规章制度/经营管理类/关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）/关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：附件1：“四新”业务准入评审与评价表.xlsx; file_path：/规章制度/经营管理类/关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）/附件1：“四新”业务准入评审与评价表.xlsx; upload_type：规则制度 ——规则制度文件\nfile_name：附件2：“四新”业务支持评价表.xlsx; file_path：/规章制度/经营管理类/关于印发《浙商中拓集团股份有限公司“四新”业务管理办法》的通知（中拓股经4号）/附件2：“四新”业务支持评价表.xlsx; upload_type：规则制度 ——规则制度文件\n\n[来源15] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0909)\nfile_name：浙商中拓集团股份有限公司师课管理办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司师课管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司子（分）公司经理层任期制和契约化管理经营业绩考核办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司子（分）公司经理层任期制和契约化管理经营业绩考核办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司经理层经营业绩考核办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司经理层经营业绩考核办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司大宗板块平台公司考核管理办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司大宗板块平台公司考核管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司外派人员管理办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司外派人员管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司员工绩效考核管理办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司员工绩效考核管理办法.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源16] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0899)\nfile_name：浙商中拓集团股份有限公司公文处理工作细则（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司公文处理工作细则（修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司档案管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司档案管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司呈批件管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司呈批件管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司业务接待管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司业务接待管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司员工形象管理规范.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司员工形象管理规范.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司信访管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司信访管理办法.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源17] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0875)\nfile_name：浙商中拓集团股份有限公司公务用车管理办法（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司公务用车管理办法（修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司新闻宣传工作实施办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司新闻宣传工作实施办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司突发性不稳定、群体性及信访维稳事件应急预案.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司突发性不稳定、群体性及信访维稳事件应急预案.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：关于成立公司法治建设（普法）工作领导小组的通知.pdf; file_path：/规章制度/风控法务类/关于成立公司法治建设（普法）工作领导小组的通知.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司法律事务管理办法.pdf; file_path：/规章制度/风控法务类/浙商中拓集团股份有限公司法律事务管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司担保物管理实施细则.pdf; file_path：/规章制度/风控法务类/浙商中拓集团股份有限公司担保物管理实施细则/浙商中拓集团股份有限公司担保物管理实施细则.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源18] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0752)\nfile_name：【战略研究】技术赋能·逆周期并购：紫金矿业穿越周期价值增长解码.pdf; file_path：/研究资料/战略及对标/【战略研究】技术赋能·逆周期并购：紫金矿业穿越周期价值增长解码.pdf; upload_type：研究资料 ——规则制度文件\nfile_name：【企业研究】洛阳钼业：“矿山+贸易”布局全球，铜钴资源强化增长引擎_余健_20260409.pdf; file_path：/研究资料/战略及对标/【企业研究】洛阳钼业：“矿山+贸易”布局全球，铜钴资源强化增长引擎_余健_20260409.pdf; upload_type：研究资料 ——规则制度文件\nfile_name：【战略研究】大宗商品供应链行业头部企业对标分析_贾付志成_20260612.pdf; file_path：/研究资料/战略及对标/【战略研究】大宗商品供应链行业头部企业对标分析_贾付志成_20260612.pdf; upload_type：研究资料 ——规则制度文件\nfile_name：【中拓研究院】产业政策周报第10期（12.29-01.11）.pdf; file_path：/研究资料/宏观及产业政策/【中拓研究院】产业政策周报第10期（12.29-01.11）.pdf; upload_type：研究资料 ——规则制度文件\nfile_name：【中拓研究院】产业政策周报第13期（01.26-02.01）.pdf; file_path：/研究资料/宏观及产业政策/【中拓研究院】产业政策周报第13期（01.26-02.01）.pdf; upload_type：研究资料 ——规则制度文件\n\n[来源19] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0732)\nfile_name：浙商中拓集团股份有限公司经营管理月度例会制度（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司经营管理月度例会制度（修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司办公会议事规则.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司办公会议事规则.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司保密工作管理办法（试行）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司保密工作管理办法（试行）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司印章证照管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司印章证照管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司出国（境）管理办法（2020年修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司出国（境）管理办法（2020年修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司网站管理办法（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司网站管理办法（修订）.pdf; upload_type：规则制度 ——规则制度文件\n\n[来源20] (vector) 文档: 知识库文件2.xlsx | file_id:  (相关度=0.0728)\nfile_name：2025-08-22：浙商中拓：《董事会议事规则》（2025年8月）.pdf; file_path：/规章制度/法人治理类/2025-08-22：浙商中拓：《董事会议事规则》（2025年8月）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：2025-08-22：浙商中拓：《股东会议事规则》(2025年8月).pdf; file_path：/规章制度/法人治理类/2025-08-22：浙商中拓：《股东会议事规则》(2025年8月).pdf; upload_type：规则制度 ——规则制度文件\nfile_name：关于印发《浙商中拓集团股份有限公司PTTopPowerResourcesIndonesia员工管理办法》的通知（中拓股人22号）.pdf; file_path：/规章制度/人力资源类/关于印发《浙商中拓集团股份有限公司PTTopPowerResourcesIndonesia员工管理办法》的通知（中拓股人22号）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司安全生产管理办法（2024版）.pdf; file_path：/规章制度/安全管理类/浙商中拓集团股份有限公司安全生产管理办法（2024版）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：附件：整改通知函.xlsx; file_path：/规章制度/风控法务类/浙商中拓集团股份有限公司经营风险检查管理办法（试行）/附件：整改通知函.xlsx; upload_type：规则制度 ——规则制度文件\n"}
+
+data: {"type": "status_end", "graphId": {"session_id": "__default__"}, "task_id": "generator", "title": "✅ 回答生成完成", "progress": "85%"}
+
+data: {"type": "status_start", "graphId": {"session_id": "__default__"}, "task_id": "aggregator", "title": "📊 正在整理引用来源..."}
+
+data: {"type": "sources", "graphId": {"session_id": "__default__"}, "sources": [{"index": 1, "source_file": "07 中拓光盈风险事件类型及风险识别、防范、处置分析", "source_type": "es", "file_id": "", "content_preview": "这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。\n风险事件类型分析、识别、处置及防范\n中拓光盈\n", "score": 0.8936}, {"index": 2, "source_file": "[实体] 中拓光盈", "source_type": "graph_rag", "file_id": "", "content_preview": "实体: 中拓光盈 - 中拓光盈是公司下属事业部，由总经理杨峻峰汇报其风险事件分析。<SEP>中拓光盈是一家涉及电站项目运营的企业，面临多起与经销商及项目相关的法律纠纷和风险事件。<SEP>中拓光盈是5月份安全检查的被检单位之一。<SEP>文件中提及的组织，其风险事件类型被专门分析。<SEP>中拓光盈是一家公司，定期进行经营分析汇报。", "score": 0.7916}, {"index": 3, "source_file": "[实体] 中拓光盈-2023", "source_type": "graph_rag", "file_id": "", "content_preview": "实体: 中拓光盈-2023 - 中拓光盈-2023是浙商中拓集团股份有限公司的参股公司之一。", "score": 0.7777}, {"index": 4, "source_file": "[实体] 浙商中拓光盈(杭州)新能源科技有限公司", "source_type": "graph_rag", "file_id": "", "content_preview": "实体: 浙商中拓光盈(杭州)新能源科技有限公司 - 浙商中拓光盈(杭州)新能源科技有限公司是浙商中拓集团股份有限公司的参股公司之一。<SEP>浙商中拓光盈(杭州)新能源科技有限公司是一家注册于浙江省杭州市的控股企业，注册资本为20000万元，成立于2023年12月6日，经营状态正常，2023年利润总额为-3万元，未进行利润分配。>", "score": 0.777}, {"index": 5, "source_file": "[关系] 浙商中拓光盈(杭州)新能源科技有限公司 -> 浙商中拓集团股份有限公司", "source_type": "graph_rag", "file_id": "", "content_preview": "关系: 浙商中拓光盈(杭州)新能源科技有限公司 -> 浙商中拓集团股份有限公司 - 浙商中拓光盈(杭州)新能源科技有限公司是浙商中拓集团股份有限公司的参股公司。", "score": 0.7532}, {"index": 6, "source_file": "[实体] 中拓光盈系统", "source_type": "graph_rag", "file_id": "", "content_preview": "实体: 中拓光盈系统 - 中拓光盈系统是用于管理签收、库龄查询、库存出库等业务流程的信息系统。<SEP>中拓光盈系统是用于经销商签收、库存管理和序列号校验的信息系统，发货后3日未签收则自动计算库龄。", "score": 0.7513}, {"index": 7, "source_file": "[实体] 浙江省杭州市萧山区北干街道拓中大厦1幢2311室", "source_type": "graph_rag", "file_id": "", "content_preview": "实体: 浙江省杭州市萧山区北干街道拓中大厦1幢2311室 - 该地址为浙商中拓光盈(杭州)新能源科技有限公司的注册地。>", "score": 0.7509}, {"index": 8, "source_file": "07 中拓光盈风险事件类型及风险识别、防范、处置分析.pptx", "source_type": "vector", "file_id": "", "content_preview": "与次级经销商、实际施工方的间接纠纷、诉讼\n类型: 经销商间纠纷; 一级经销商: 陕西仕丞; 基本案情: 2025年底，次级经销商与施工队之间未签合同，完工后次级经销商拒不支付工程款，施工队来公司讨要款项; 当前进度: 已处理完成\n类型: 经销商间诉讼; 一级经销商: 山西中业; 基本案情: 二级经销商与三级经销商存在结算争议，三级经销商将中拓光盈列为共同被告; 当前进度: 审理中，配合法院补充材料", "score": 0.5454}, {"index": 9, "source_file": "07 中拓光盈风险事件类型及风险识别、防范、处置分析.pptx", "source_type": "vector", "file_id": "", "content_preview": "风险事件类型分析、识别、处置及防范中拓光盈\n2026年5月\n01\n风险事件情况汇报目录CONTENTS\n02\n事前如何做好风险识别防范\n03\n事中如何做好止损动作\n04\n事后如何做好风险处置风险事件分类情况概览\n01 与一级经销商的直接纠纷、诉讼\n核心特征：因款项暂扣、合同违约、产品质量问题等引发的直接法律或经济纠纷。\n当前现状：涉及1起经销商上门讨款事件(德悦)，2起我司起诉经销商案(山东谦泰、", "score": 0.5018}, {"index": 10, "source_file": "智能科技开票信息", "source_type": "es", "file_id": "", "content_preview": "中拓智能科技开票信息\n名称：浙商中拓集团智能科技（浙江）有限公司\n统一社会信用代码：91330109MAEKXBKB86\n地址：浙江省杭州市萧山区盈丰街道双澜世环创新中心2幢105-34室\n电话：0571-87852866\n银行账号：571923310510001\n开户银行：招商银行股份有限公司杭州钱塘支行", "score": 0.1815}, {"index": 11, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：浙商中拓集团股份有限公司企业文化理念体系（2019年修订版）.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司企业文化理念体系（2019年修订版）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司2019年企业文化建设实施方案.pdf; file_path：/规章制度/党建群团类/浙商中拓集", "score": 0.1267}, {"index": 12, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：浙商中拓集团股份有限公司关企沟通联系和合作管理办法.pdf; file_path：/规章制度/物流管理类/浙商中拓集团股份有限公司关企沟通联系和合作管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司投资管理办法.pdf; file_path：/规章制度/投资管理类/浙商中拓集团股份有限公司投资管理办法.pdf; ", "score": 0.0947}, {"index": 13, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：浙商中拓集团股份有限公司人力资源管理与工会劳动法律监督沟通协商机制实施办法.pdf; file_path：/规章制度/党建群团类/浙商中拓集团股份有限公司人力资源管理与工会劳动法律监督沟通协商机制实施办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司贯彻落实集团“党建强基双融强企”工程的实施方案.pdf; file_", "score": 0.0946}, {"index": 14, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：附件1.评级管理.pdf; file_path：/规章制度/经营管理类/浙商中拓集团股份有限公司期货和衍生品风控管理实施细则（修订）/附件1.评级管理.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：附件2.交易策略分级授权审批.pdf; file_path：/规章制度/经营管理类/浙商中拓集团股份有限公司期货和衍生品风控管理实施细则（修订）/", "score": 0.092}, {"index": 15, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：浙商中拓集团股份有限公司师课管理办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司师课管理办法.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司子（分）公司经理层任期制和契约化管理经营业绩考核办法.pdf; file_path：/规章制度/人力资源类/浙商中拓集团股份有限公司子（分）公司", "score": 0.0909}, {"index": 16, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：浙商中拓集团股份有限公司公文处理工作细则（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司公文处理工作细则（修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司档案管理办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司档案管理办法.pdf; up", "score": 0.0899}, {"index": 17, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：浙商中拓集团股份有限公司公务用车管理办法（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司公务用车管理办法（修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司新闻宣传工作实施办法.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司新闻宣传工作实施办法", "score": 0.0875}, {"index": 18, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：【战略研究】技术赋能·逆周期并购：紫金矿业穿越周期价值增长解码.pdf; file_path：/研究资料/战略及对标/【战略研究】技术赋能·逆周期并购：紫金矿业穿越周期价值增长解码.pdf; upload_type：研究资料 ——规则制度文件\nfile_name：【企业研究】洛阳钼业：“矿山+贸易”布局全球，铜钴资源强化增长引擎_余健_20260409.pdf; file_pa", "score": 0.0752}, {"index": 19, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：浙商中拓集团股份有限公司经营管理月度例会制度（修订）.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司经营管理月度例会制度（修订）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：浙商中拓集团股份有限公司办公会议事规则.pdf; file_path：/规章制度/综合管理类/浙商中拓集团股份有限公司办公会议事规则.p", "score": 0.0732}, {"index": 20, "source_file": "知识库文件2.xlsx", "source_type": "vector", "file_id": "", "content_preview": "file_name：2025-08-22：浙商中拓：《董事会议事规则》（2025年8月）.pdf; file_path：/规章制度/法人治理类/2025-08-22：浙商中拓：《董事会议事规则》（2025年8月）.pdf; upload_type：规则制度 ——规则制度文件\nfile_name：2025-08-22：浙商中拓：《股东会议事规则》(2025年8月).pdf; file_path：/规", "score": 0.0728}], "total_sources": 20, "citations": [1, 8]}
+
+data: {"type": "images", "graphId": {"session_id": "__default__"}, "images": [{"image_summary": "这是一张企业品牌标志图。画面左侧为图形标识，由一个银灰色月牙形弧形与一块深蓝色长方体组合而成，呈现立体感，象征稳健与开拓。右侧为品牌名称，主文字为深蓝色粗体汉字“浙商中拓”，字体设计简洁有力，横平竖直；其下方配有对应的英文标识“ZHESHANG DEVELOPMENT”，采用蓝色无衬线大写字母。整体设计风格现代、大气，突显企业的商务形象与国际化视野。", "image_source": "D:\\projects\\zmd\\knowledge-base-platform\\rag\\category_chunk\\temp\\07 中拓光盈风险事件类型及风险识别、防范、处置分析\\output\\07 中拓光盈风险事件类型及风险识别、防范、处置分析\\images\\f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png", "image_path": "D:\\projects\\zmd\\knowledge-base-platform\\rag\\category_chunk\\temp\\07 中拓光盈风险事件类型及风险识别、防范、处置分析\\images\\f1901e4f1c3ab0da6cf5dcf349c322775612e9d5429149eb65d1eee75abbb0e9.png", "doc_name": "07 中拓光盈风险事件类型及风险识别、防范、处置分析"}], "total_images": 1}
+
+data: {"type": "recall_summary", "graphId": {"session_id": "__default__"}, "total": 20, "source_stats": {"vector": 180, "es": 45, "graph_rag": 120}, "final_source_stats": {"es": 2, "graph_rag": 6, "vector": 12}, "elapsed": 58.16}
+
+data: {"type": "status_end", "graphId": {"session_id": "__default__"}, "task_id": "aggregator", "title": "✅ 引用来源整理完成", "progress": "100%"}
+
+data: {"type": "control", "graphId": {"session_id": "__default__"}, "content": "2026-08-16 21:42:02", "signal": "END", "progress": "100%"}

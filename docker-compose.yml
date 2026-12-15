@@ -1,0 +1,109 @@
+# ============================================================
+# 知识中台 - Docker Compose 配置
+# ============================================================
+# 
+# 使用方式:
+#   开发环境: docker-compose up --build
+#   生产环境: docker-compose -f docker-compose.yml up -d --build
+#   停止服务: docker-compose down
+#   查看日志: docker-compose logs -f app
+#
+# 外部服务说明:
+#   本项目依赖以下外部服务（通过环境变量配置地址）:
+#   - Qdrant 向量库 (默认: 172.28.106.163:8892)
+#   - Elasticsearch (默认: 172.28.106.163:9020)
+#   - LightRAG 知识图谱 (默认: 10.20.2.11:7687)
+#   - 嵌入模型服务 bge-m3 (默认: 10.20.2.11:7002)
+#   - 重排模型服务 bge-reranker (默认: 10.20.2.11:7001)
+#   - LLM 大模型服务 (默认: 10.20.2.11:8006)
+#
+#   如果这些服务在宿主机或内网其他机器上，使用 host.docker.internal
+#   或直接用内网 IP 地址（默认值已配置好）
+# ============================================================
+
+version: "3.8"
+
+services:
+  # ─── 知识中台应用 ─────────────────────────────────────────────
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: knowledge-base-platform
+    ports:
+      - "8000:8888"
+    environment:
+      # ─── 基础配置 ───
+      - PYTHONIOENCODING=utf-8
+      - PYTHONUTF8=1
+      
+      # ─── 数据库配置 ───
+      # SKIP_DB=1 时跳过 MySQL 连接（使用 SQLite 或无数据库模式）
+      - SKIP_DB=1
+      # 如需 MySQL，取消下面注释并配置正确的地址:
+      # - SKIP_DB=0
+      # - DATABASE_URL=mysql+pymysql://root:Admin123@mysql:3306/knowledge_platform?charset=utf8mb4
+      
+      # ─── 外部服务地址 ───
+      # 如果外部服务在宿主机上运行，使用 host.docker.internal
+      # 如果使用内网固定 IP，保持默认值即可（在 service_config.py 中配置）
+      - QDRANT_HOST=172.28.106.163
+      - QDRANT_PORT=8892
+      - ES_HOST=http://172.28.106.163:9020
+      - BGE_M3_API_URL=http://10.20.2.11:7002/v1
+      - RERANK_SERVICE_URL=http://10.20.2.11:7001
+      - LIGHTRAG_HOST=10.20.2.11
+      - LIGHTRAG_PORT=7687
+      - LIGHTRAG_DEFAULT_WORKSPACE=default
+      - LLM_BASE_URL=http://10.20.2.11:8006/v1/
+      - LLM_MODEL_NAME=Qwen3.6-27B-FP8
+      
+      # ─── SSO 配置（可选）───
+      - SSO_ENABLED=true
+      - OA_BASE_URL=https://oa16.zmd.com.cn/
+      
+      # ─── JWT 密钥（生产环境请修改）───
+      - SECRET_KEY=knowledge-platform-secret-key-change-in-production
+    
+    volumes:
+      # 日志持久化
+      - app_logs:/app/logs
+      # 如需热重载，可挂载代码目录（开发环境）
+      # - .:/app
+    
+    restart: unless-stopped
+    
+    # 如果需要访问宿主机上的服务（如 Qdrant、ES）
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8888/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # ─── MySQL 数据库（可选）──────────────────────────────────────
+  # 如需启用 MySQL，取消下面的注释，并将 SKIP_DB 设为 0
+  # mysql:
+  #   image: mysql:8.0
+  #   container_name: knowledge-base-mysql
+  #   ports:
+  #     - "3306:3306"
+  #   environment:
+  #     - MYSQL_ROOT_PASSWORD=Admin123
+  #     - MYSQL_DATABASE=knowledge_platform
+  #     - MYSQL_CHARSET=utf8mb4
+  #     - MYSQL_COLLATION=utf8mb4_unicode_ci
+  #   volumes:
+  #     - mysql_data:/var/lib/mysql
+  #   restart: unless-stopped
+  #   command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+
+# ─── 数据卷 ─────────────────────────────────────────────────────
+volumes:
+  app_logs:
+    driver: local
+  # mysql_data:
+  #   driver: local

@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# 日志
+logs/
+*.log
+
+# 测试
+test_*.py
+.pytest_cache/
+.coverage
+
+# 文档
+readme/
+*.md
+!requirements.txt
+
+# 临时文件与运行时数据
+temp/
+uploads/
+downloads/
+error_files/
+.workbuddy/
+test/output/
+eval/results/
+eval/datasets/
+
+# 解析临时暂存
+rag/category_chunk/temp/
+rag/parse/temp/
+meta/output/
+
+# 其他
+*.db
+*.sqlite
+.env.local
+node_modules/

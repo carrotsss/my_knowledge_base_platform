@@ -1,0 +1,11 @@
+连接 Qdrant: D:\projects\zmd\knowledge-base-platform\rag\embed\qdrant_data
+======================================================================
+  Qdrant 向量库检索准确度测试报告
+  测试时间: 2026-07-21 00:24:37
+  存储路径: D:\projects\zmd\knowledge-base-platform\rag\embed\qdrant_data
+======================================================================
+
+>>> Collection 总数: 1
+----------------------------------------------------------------------
+  Collection: case_paragraphs - 获取详情失败: 'CollectionInfo' object has no attribute 'vectors_count'
+未找到任何 collection，请先构建索引。
